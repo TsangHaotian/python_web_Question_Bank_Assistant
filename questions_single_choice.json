@@ -1,0 +1,4860 @@
+[
+  {
+    "id": 1,
+    "type": "single_choice",
+    "question": "新世纪新阶段，我国经济社会发展在经济增长上呈现出的新的阶段性特征不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "长期形成的粗放型增长方式尚未根本改变"
+      },
+      {
+        "label": "B",
+        "text": "走在世界最前列"
+      },
+      {
+        "label": "C",
+        "text": "生产力水平总体上还不高"
+      },
+      {
+        "label": "D",
+        "text": "长期形成的结构性矛盾尚未根本改变"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 2,
+    "type": "single_choice",
+    "question": "邓小平指出：“我们提出的外交政策的一面倒，愈早表现于行动则对我愈有利（毛主席说，这样是主动的倒，免得将来被动的倒）。”新中国成立之初，根据当时的国内外环境，中国宣布站在（）阵营一边。",
+    "options": [
+      {
+        "label": "A",
+        "text": "社会主义"
+      },
+      {
+        "label": "B",
+        "text": "资本主义"
+      },
+      {
+        "label": "C",
+        "text": "封建主义"
+      },
+      {
+        "label": "D",
+        "text": "帝国主义"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 3,
+    "type": "single_choice",
+    "question": "社会主义和市场经济的关系，是社会主义经济理论和实践发展中的一个重大问题。关于社会主义市场经济理论，下列理解中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "计划经济和市场经济不是划分社会制度的标志"
+      },
+      {
+        "label": "B",
+        "text": "社会主义实行市场经济要把计划的手段和市场的手段结合起来"
+      },
+      {
+        "label": "C",
+        "text": "市场经济作为资源配置的一种方式本身不具有制度属性"
+      },
+      {
+        "label": "D",
+        "text": "计划的手段因其固有的局限性和僵化性使得它无法调节经济活动"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 4,
+    "type": "single_choice",
+    "question": "关于对农业、手工业的社会主义改造中的自愿互利基本原则，下列做法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "采取耐心说服教育、典型示范和国家帮助的方法"
+      },
+      {
+        "label": "B",
+        "text": "采取剥夺的手段和强迫命令的方法让农民和手工业者入社"
+      },
+      {
+        "label": "C",
+        "text": "在农民和手工业者加入合作社时，要合理地处理生产资料入社的折价和收益补偿问题"
+      },
+      {
+        "label": "D",
+        "text": "农民和手工业者入社以后，要处理好各方面的经济关系及生产和收益分配方面的问题"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 5,
+    "type": "single_choice",
+    "question": "1939 年 7 月 7 日，是卢沟桥事变爆发 2 周年纪念日，华北联大在延安举行开学典礼，校长成仿吾请毛泽东作报告。毛泽东以他特有的广征博引方式发表讲话，他说：“当年姜子牙下昆仑山，元始天尊赠了他杏黄旗、四不象和打神",
+    "options": [
+      {
+        "label": "A",
+        "text": "鞭三样法宝。现在你们出发上前线"
+      },
+      {
+        "label": "A",
+        "text": "土地革命、武装斗争、农村革命根据地建设"
+      },
+      {
+        "label": "B",
+        "text": "统一战线、武装斗争、党的建设"
+      },
+      {
+        "label": "C",
+        "text": "实事求是、群众路线、独立自主"
+      },
+      {
+        "label": "D",
+        "text": "理论联系实际、密切联系群众、批评与自我批评"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 6,
+    "type": "single_choice",
+    "question": "在新民主主义革命、社会主义革命和建设时期创立的（A），是马克思列宁主义在中国的运用和发展，是被实践证明了的关于中国革命和建设的正确的理论原则和经验总结，是中国共产党集体智慧的结晶。",
+    "options": [
+      {
+        "label": "A",
+        "text": "毛泽东思想"
+      },
+      {
+        "label": "B",
+        "text": "邓小平理论"
+      },
+      {
+        "label": "C",
+        "text": "“三个代表”重要思想"
+      },
+      {
+        "label": "D",
+        "text": "科学发展观"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 7,
+    "type": "single_choice",
+    "question": "生产力是推动社会进步的最活跃、最革命的要素，（B）是发展生产力的决定因素。",
+    "options": [
+      {
+        "label": "A",
+        "text": "文化发展进步"
+      },
+      {
+        "label": "B",
+        "text": "科技进步和创新"
+      },
+      {
+        "label": "C",
+        "text": "企业数量增长"
+      },
+      {
+        "label": "D",
+        "text": "人口总数稳定"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 8,
+    "type": "single_choice",
+    "question": "在第一次国共合作的大革命时期，中国革命的主要对象是（A）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "帝国主义支持下的北洋军阀"
+      },
+      {
+        "label": "B",
+        "text": "国民党新军阀"
+      },
+      {
+        "label": "C",
+        "text": "日本帝国主义"
+      },
+      {
+        "label": "D",
+        "text": "美帝国主义支持下的国民党反动派"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 9,
+    "type": "single_choice",
+    "question": "我们党初步探索适合中国国情的社会主义建设道路，在理论和实践上作出许多开创性贡献，为改革开放后开辟中国特色社会主义道路提供了理论准备和宝贵经验。毛泽东发表的（B）成为党探索中国社会主义建设道路的良好开端。",
+    "options": [
+      {
+        "label": "A",
+        "text": "《论人民民主专政》"
+      },
+      {
+        "label": "B",
+        "text": "《论十大关系》"
+      },
+      {
+        "label": "C",
+        "text": "《纪念孙中山先生》"
+      },
+      {
+        "label": "D",
+        "text": "《关于正确处理人民内部矛盾的问题》"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 10,
+    "type": "single_choice",
+    "question": "半殖民地半封建社会的社会性质，决定了近代中国不可能是一个独立的民主国家，外部没有民族独立，而受帝国主义压迫；内部没有起码的资产阶级民主，反动统治阶级凭借强大的反革命武装对人民实行独裁恐怖统治。这种社会性质决定了中国革命的主要斗争形式是（B）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "争取民主"
+      },
+      {
+        "label": "B",
+        "text": "农民运动"
+      },
+      {
+        "label": "C",
+        "text": "武装斗争"
+      },
+      {
+        "label": "D",
+        "text": "工人运动"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 11,
+    "type": "single_choice",
+    "question": "1956 年 4 月，毛泽东提出把马克思列宁主义基本原理同中国具体实际进行“第二次结合”，其目的是（C）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "找出在中国怎样建设共产主义的道路B、 为社会主义改造创造条件"
+      },
+      {
+        "label": "C",
+        "text": "找出在中国怎样建设社会主义的道路D、 全面建设社会主义现代化强国"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 12,
+    "type": "single_choice",
+    "question": "三湾改编保证了我军的无产阶级性质，从政治上、组织上奠定了新型人民军队的基础。三湾改编的主要内容不包括（b）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "在政治上官兵平等"
+      },
+      {
+        "label": "B",
+        "text": "成立各级士兵委员会"
+      },
+      {
+        "label": "C",
+        "text": "实行民主制度"
+      },
+      {
+        "label": "D",
+        "text": "创造性地将支部建在团上"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 13,
+    "type": "single_choice",
+    "question": "马克思主义是我们立党立国、兴党兴国的根本指导思想。关于坚持马克思主义，下列做法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "以我们正在做的事情为中心B、 着眼于对马克思主义理论的照本宣科"
+      },
+      {
+        "label": "C",
+        "text": "着眼于对实际问题的理论思考D、 着眼于新的实践和新的发展"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 14,
+    "type": "single_choice",
+    "question": "群众路线本质上体现的是马克思主义关于()是历史的创造者这一基本原",
+    "options": [
+      {
+        "label": "A",
+        "text": "人民群众"
+      },
+      {
+        "label": "B",
+        "text": "杰出人物"
+      },
+      {
+        "label": "C",
+        "text": "自然地理环境"
+      },
+      {
+        "label": "D",
+        "text": "哲学思想"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 15,
+    "type": "single_choice",
+    "question": "社会主义革命和建设时期，党面临的主要任务是，实现从新民主主义到社会主义的转变，进行社会主义革命，推进社会主义建设，为实现中华民族伟大复兴奠定根本政治前提和制度基础。中国社会步入社会主义社会最主要的标志是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "社会主义政治制度的确立B、 社会主义经济制度的确立"
+      },
+      {
+        "label": "C",
+        "text": "民主革命遗留任务的完成D、 人民民主专政政权的建立"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 16,
+    "type": "single_choice",
+    "question": "关于中国共产党区别于其他任何政党的显著标志，下列说法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "理论和实践相结合的作风B、 和人民群众紧密地联系在一起的作风"
+      },
+      {
+        "label": "C",
+        "text": "自我批评的作风D、 通过大力激发资本逐利性来发展市场经济的作风"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 17,
+    "type": "single_choice",
+    "question": "中华文明具有突出的统一性，国家统一永远是中国核心利益的核心。1981年 9 月 30 日，()发表关于台湾回归祖国，实现和平统一的方针政策的谈话，进一步阐明了实现和平统一的九条方针政策。",
+    "options": [
+      {
+        "label": "A",
+        "text": "李先念"
+      },
+      {
+        "label": "B",
+        "text": "邓小平"
+      },
+      {
+        "label": "C",
+        "text": "陈云"
+      },
+      {
+        "label": "D",
+        "text": "叶剑英"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 18,
+    "type": "single_choice",
+    "question": "拥有马克思主义科学理论指导是我们党坚定信仰信念、把握历史主动的根本所在。关于如何对待马克思主义，下列各项中正确的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "采取教条主义的态度B、 不采取实用主义的态度"
+      },
+      {
+        "label": "C",
+        "text": "什么都用马克思主义经典作家的语录来说话"
+      },
+      {
+        "label": "D",
+        "text": "根据需要找一大堆语录，把什么事都说成是马克思、恩格斯当年说过了"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 19,
+    "type": "single_choice",
+    "question": "中国共产党在革命实践中不断积累丰富的经验，对近代中国革命的规律性认识趋于成熟，逐步形成了系统化的适合中国国情的()革命理论。",
+    "options": [
+      {
+        "label": "A",
+        "text": "旧民主主义"
+      },
+      {
+        "label": "B",
+        "text": "封建主义"
+      },
+      {
+        "label": "C",
+        "text": "新民主主义"
+      },
+      {
+        "label": "D",
+        "text": "自由主义"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 20,
+    "type": "single_choice",
+    "question": "邓小平明确指出：“改革是中国的第二次革命。”所谓第二次革命，是与中国共产党领导的第一次革命相对而言的。社会主义改革的性质是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "社会主义基本制度的改革B、 社会主义经济运行方式的改变"
+      },
+      {
+        "label": "C",
+        "text": "社会主义原有体制的修补D、 社会主义制度的自我完善和发展"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 21,
+    "type": "single_choice",
+    "question": "面对中国近代以来山河破碎、内忧外患的深重灾难，以毛泽东为主要代表的中国共产党人，胸怀远大理想，脚踏中国地，创立了毛泽东思想。毛泽东思想初步形成的标志是提出并阐述了()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "实事求是的思想路线B、 农村包围城市、武装夺取政权的思想"
+      },
+      {
+        "label": "C",
+        "text": "新民主主义革命的总路线D、 中国革命的首要问题"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 22,
+    "type": "single_choice",
+    "question": "1953 年 2 月，中央作出《关于农业生产互助合作的决议》，要求在农村普遍成立社会主义萌芽性质的互助组。关于农业互助组，下列说法中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "主要是为了解决农业生产过程中各自的劳动力、畜力、农具不足的困难B、 由农民自愿组成"
+      },
+      {
+        "label": "C",
+        "text": "土地耕畜和其他生产资料归集体所有D、 具有社会主义萌芽性质"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 23,
+    "type": "single_choice",
+    "question": "()是科学发展观的核心立场，集中体现了马克思主义的基本原理，体现了我们党全心全意为人民服务的根本宗旨和推动经济社会发展的根本目的，是社会主义的本质特征。",
+    "options": [
+      {
+        "label": "A",
+        "text": "以人为本"
+      },
+      {
+        "label": "B",
+        "text": "单纯追求经济增长"
+      },
+      {
+        "label": "C",
+        "text": "注重多出快出政绩"
+      },
+      {
+        "label": "D",
+        "text": "形式主义"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 24,
+    "type": "single_choice",
+    "question": "新中国成立初期，随着全国土地改革的基本完成，国内的主要矛盾是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "人民大众同帝国主义、封建主义和国民党反动派残余势力之间的矛盾"
+      },
+      {
+        "label": "B",
+        "text": "工人阶级和资产阶级的矛盾"
+      },
+      {
+        "label": "C",
+        "text": "生产力与生产关系的矛盾和经济基础与上层建筑的矛盾"
+      },
+      {
+        "label": "D",
+        "text": "人民日益增长的物质文化需要同落后的社会生产之间的矛盾"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 25,
+    "type": "single_choice",
+    "question": "中国特色社会主义理论体系的开篇之作是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "毛泽东思想"
+      },
+      {
+        "label": "B",
+        "text": "邓小平理论"
+      },
+      {
+        "label": "C",
+        "text": "“三个代表”重要思想"
+      },
+      {
+        "label": "D",
+        "text": "科学发展观"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 26,
+    "type": "single_choice",
+    "question": "新民主主义社会不是一个独立的社会形态，而是由新民主主义转变到社会主义的过渡性的社会形态。新民主主义社会存在着五种经济成分，其中，属于过渡形式的经济成分的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "国营经济和合作社经济B、 私人资本主义经济和国家资本主义经济"
+      },
+      {
+        "label": "C",
+        "text": "合作社经济和国家资本主义经济D、 个体经济和合作社经济"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 27,
+    "type": "single_choice",
+    "question": "邓小平“三步走”的发展战略构想的第三步是，到（），人均国民生产总值达到中等发达国家水平，人民生活比较富裕，基本实现现代化。然后，在这个基础上继续前进。",
+    "options": [
+      {
+        "label": "A",
+        "text": "20 世纪末"
+      },
+      {
+        "label": "B",
+        "text": "建党一百年时"
+      },
+      {
+        "label": "C",
+        "text": "21 世纪中叶"
+      },
+      {
+        "label": "D",
+        "text": "21 世纪末"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 28,
+    "type": "single_choice",
+    "question": "新民主主义社会的五种经济成分中，处于十字路口的经济成分是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "社会主义经济"
+      },
+      {
+        "label": "B",
+        "text": "半社会主义性质的合作社经济"
+      },
+      {
+        "label": "C",
+        "text": "个体经济"
+      },
+      {
+        "label": "D",
+        "text": "国家资本主义经济"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 29,
+    "type": "single_choice",
+    "question": "我国对资本主义工商业的社会主义改造，是通过国家资本主义道路，采取和平赎买的方式进行的。对资本主义工商业实行和平赎买的优点不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "有利于发挥私营工商业在国计民生方面的积极作用B、 有利于争取和团结民族资产阶级"
+      },
+      {
+        "label": "C",
+        "text": "有利于激化工人阶级和民族资产阶级之间的对抗性矛盾"
+      },
+      {
+        "label": "D",
+        "text": "有利于发挥民族资产阶级中大多数人的知识、才能、技术专长和管理经验"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 30,
+    "type": "single_choice",
+    "question": "领导权是革命的、根本的和首要的问题，也是中国革命首先要回答和解决的最基本问题。工人阶级实现革命领导权的基础是对于（）的领导。",
+    "options": [
+      {
+        "label": "A",
+        "text": "农民"
+      },
+      {
+        "label": "B",
+        "text": "小资产阶级"
+      },
+      {
+        "label": "C",
+        "text": "民族资产阶级"
+      },
+      {
+        "label": "D",
+        "text": "官僚资产阶级"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 31,
+    "type": "single_choice",
+    "question": "党建立、巩固和发展统一战线，要正确对待资产阶级，尤其是民族资产阶级。无产阶级在同资产阶级的联盟中必须实行的方针是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "又联合又斗争"
+      },
+      {
+        "label": "B",
+        "text": "“一切经过统一战线”"
+      },
+      {
+        "label": "C",
+        "text": "“一切服从统一战线”"
+      },
+      {
+        "label": "D",
+        "text": "团结—批评—团结"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 32,
+    "type": "single_choice",
+    "question": "（）是科学发展观的核心立场，集中体现了马克思主义的基本原理，体现了我们党全心全意为人民服务的根本宗旨和推动经济社会发展的根本目的，是社会主义的本质特征。",
+    "options": [
+      {
+        "label": "A",
+        "text": "以人为本"
+      },
+      {
+        "label": "B",
+        "text": "单纯追求经济增长"
+      },
+      {
+        "label": "C",
+        "text": "注重多出快出政绩"
+      },
+      {
+        "label": "D",
+        "text": "形式主义"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 33,
+    "type": "single_choice",
+    "question": "文艺事业是党和人民的重要事业，文艺战线是党和人民的重要战线。发展先进文化，需要重视社会主义文艺事业的繁荣发展，下列做法中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "尊重作家艺术家的创造性劳动B、 坚持党的文艺工作方针"
+      },
+      {
+        "label": "C",
+        "text": "在艺术创作上压制不同形式和风格的自由发展"
+      },
+      {
+        "label": "D",
+        "text": "在艺术理论上提倡不同观点和学派的自由讨论"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 34,
+    "type": "single_choice",
+    "question": "“什么是社会主义、怎样建设社会主义”是邓小平在领导改革开放和现代化建设这一新的革命过程中，不断提出和反复思考的首要的基本的理论问题。搞清楚这一问题的关键是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "在坚持社会主义基本制度的基础上进一步认清社会主义的本质"
+      },
+      {
+        "label": "B",
+        "text": "在正确分析我国社会主义主要矛盾的基础上进一步明确社会主义的根本任务"
+      },
+      {
+        "label": "C",
+        "text": "在认清基本国情的基础上进一步把握我国社会主义的发展阶段"
+      },
+      {
+        "label": "D",
+        "text": "在总结我国社会主义历史经验的基础上进一步揭示社会主义社会发展的一般规律"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 35,
+    "type": "single_choice",
+    "question": "（）的胜利开辟了世界无产阶级社会主义革命的新时代，也给中国送来了马克思列宁主义。",
+    "options": [
+      {
+        "label": "A",
+        "text": "法国大革命"
+      },
+      {
+        "label": "B",
+        "text": "俄国十月革命"
+      },
+      {
+        "label": "C",
+        "text": "英国资产阶级革命"
+      },
+      {
+        "label": "D",
+        "text": "美国独立战争"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 36,
+    "type": "single_choice",
+    "question": "不再把计划经济同商品经济对立起来，这是社会主义经济理论的重大突破。1984 年党的十二届三中全会作出了（），提出了社会主义经济是公有制基础上的有计划的商品经济。",
+    "options": [
+      {
+        "label": "A",
+        "text": "《中共中央关于整党的决定》B、 《中共中央关于社会主义精神文明建设指导方针的决议》"
+      },
+      {
+        "label": "C",
+        "text": "《中共中央关于制定国民经济和社会发展第七个五年计划的建议》"
+      },
+      {
+        "label": "D",
+        "text": "《中共中央关于经济体制改革的决定》"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 37,
+    "type": "single_choice",
+    "question": "统一战线是无产阶级政党策略思想的重要内容。无产阶级及其政党在统一战线中必须坚持的原则是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "“一切经过统一战线”"
+      },
+      {
+        "label": "B",
+        "text": "“一切服从统一战线”"
+      },
+      {
+        "label": "C",
+        "text": "斗争到底"
+      },
+      {
+        "label": "D",
+        "text": "独立自主"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 38,
+    "type": "single_choice",
+    "question": "生产力是推动社会进步的最活跃、最革命的要素，()是发展生产力的决定因素。",
+    "options": [
+      {
+        "label": "A",
+        "text": "文化发展进步"
+      },
+      {
+        "label": "B",
+        "text": "科技进步和创新"
+      },
+      {
+        "label": "C",
+        "text": "企业数量增长"
+      },
+      {
+        "label": "D",
+        "text": "人口总数稳定"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 40,
+    "type": "single_choice",
+    "question": "我国对资本主义工商业的社会主义改造，采取了从低级到高级的国家资本主义的过渡形式。其中第二步主要实行个别企业的公私合营，这些企业（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 41,
+    "type": "single_choice",
+    "question": "毛泽东在 1957 年 2 月所作的《关于正确处理人民内部矛盾的问题》的报告中，系统论述了社会主义社会矛盾的理论。毛泽东强调，社会主义国家政治生活的主题是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 42,
+    "type": "single_choice",
+    "question": "周恩来为实现和平统一台湾所做的大量基础性、开拓性的工作，为今天海峡两岸关系奠定了重要的基础，他将我们党提出的一系列和平解决台湾问题的思想、政策和主张归纳为“一纲四目”。以下不属于“四目”的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 43,
+    "type": "single_choice",
+    "question": "在马克思主义政党领导下，人民政权可以通过和平赎买等方式完成社会主义改造，建立起社会主义基本经济制度。我国能够采取赎买的方式对资本主义工商业进行和平改造的原因不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 44,
+    "type": "single_choice",
+    "question": "()是中国社会进步和发展的最大障碍，是近代中国贫困落后和一切灾难祸害的总根源。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 45,
+    "type": "single_choice",
+    "question": "转变经济发展方式、提升经济质量是我国经济工作的重要内容。关于转变经济发展方式，下列说法中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 46,
+    "type": "single_choice",
+    "question": "思想道德建设是社会主义精神文明的重要组成部分，是贯彻以德治国方略的重要环节。关于加强社会主义思想道德建设，下列做法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 47,
+    "type": "single_choice",
+    "question": "中国革命的一些基本理论和实践问题都与农民问题紧密地联系着。中国共产党成为农民和一切革命民主派的领导者的原因不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 48,
+    "type": "single_choice",
+    "question": "要引领和推动时代发展，首先必须顺应时代大势，把握时代主题，抓住时代根本，揭示其本质特征。19 世纪末 20 世纪初，世界进入帝国主义和无产阶级革命时代，（）成为时代主题。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 49,
+    "type": "single_choice",
+    "question": "独立自主的和平外交政策是新中国 70 多年外交理论和实践的基本结晶，符合时代潮流及我国人民和世界人民根本利益。下列各项中，不符合独立自主的和平外交政策的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 50,
+    "type": "single_choice",
+    "question": "毛泽东在《新民主主义论》中指出，中国新文化是从古代的旧文化发展而来的，不能隔断历史，要尊重历史，给历史以一定的科学的地位。关于新民主主义文化是科学的，下列理解中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 51,
+    "type": "single_choice",
+    "question": "马克思主义不仅深刻改变了世界，也深刻改变了中国。在马克思列宁主义同中国工人运动的紧密结合中，中国共产党在（）年应运而生。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 52,
+    "type": "single_choice",
+    "question": "中国革命的一些基本理论和实践问题都与农民问题紧密地联系着。中国共产党成为农民和一切革命民主派的领导者的原因不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 53,
+    "type": "single_choice",
+    "question": "社会主要矛盾是处于支配地位，在社会发展过程一定阶段上起主导作用的矛盾。在半殖民地半封建的近代中国，（）是各种矛盾中最主要的矛盾。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 54,
+    "type": "single_choice",
+    "question": "20 世纪 50 年代，我国在对资本主义工商业进行社会主义改造的过程中，创造了一系列国家资本主义具体形式。以下不属于国家资本主义具体形式的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 55,
+    "type": "single_choice",
+    "question": "进入新世纪新阶段，面对进一步推进发展的艰巨任务和挑战，我们党在认真总结历史经验的基础上，对发展问题作出了新的深入思考。科学发展观对()等重大问题作出了新的科学回答，把我们对中国特色社会主义规律的认识提高到新的水平。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 56,
+    "type": "single_choice",
+    "question": "探索中国的社会主义建设道路，必须把马克思列宁主义基本原理同中国具体实际相结合。毛泽东的（）初步总结了我国社会主义建设的经验，明确提出要以苏为鉴，独立自主地探索适合中国情况的社会主义建设道路。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 57,
+    "type": "single_choice",
+    "question": "1992 年 10 月 12 日至 18 日，（）在北京召开，大会明确把建立社会主义市场经济体制作为我国经济体制改革的目标。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 58,
+    "type": "single_choice",
+    "question": "在社会主义改造时期，朱德及时指出，手工业要发展，必须响应党中央的号召，走组织起来的道路。关于个体手工业经济，下列说法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 59,
+    "type": "single_choice",
+    "question": "实现祖国完全统一是全体中华儿女的共同愿望，是民族复兴的题中之义。1979 年元旦，全国人大常委会发表（），郑重宣示了争取祖国和平统一的大政方针。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 60,
+    "type": "single_choice",
+    "question": "统一战线是无产阶级政党策略思想的重要内容。无产阶级及其政党在统一战线中必须坚持的原则是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 61,
+    "type": "single_choice",
+    "question": "关于反对封建主义，下列理解中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 62,
+    "type": "single_choice",
+    "question": "实事求是是对党的思想路线的集中概括。关于实事求是的内涵，下列理解中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 63,
+    "type": "single_choice",
+    "question": "无产阶级的领导权是新民主主义革命理论的核心问题。毛泽东在（）中，对新民主主义革命的基本经验作了集中概括，丰富和发展了马克思主义关于无产阶级领导人民革命的理论。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 64,
+    "type": "single_choice",
+    "question": "新民主主义革命理论不是凭空产生的，而是适应新民主主义革命实践的需要，在认真总结中国革命经验教训的基础上形成的。新民主主义革命理论的核心问题是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 65,
+    "type": "single_choice",
+    "question": "毛泽东在《新民主主义论》中指出，只有获得群众认可的文化才有普及的价值，只有体现出大众性特点的文化才有存在的意义。关于新民主主义文化是大众的，下列理解中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 66,
+    "type": "single_choice",
+    "question": "马克思主义只有被广大人民群众所理解、所掌握，才能转化为强大的物质力量。关于马克思主义一定要为广大人民群众所喜闻乐见，下列做法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 67,
+    "type": "single_choice",
+    "question": "关于新民主主义革命理论的基本点，下列说法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 68,
+    "type": "single_choice",
+    "question": "邓小平理论是中国特色社会主义理论体系的开篇之作。中国共产党正式提出“邓小平理论”这一概念，是在()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 69,
+    "type": "single_choice",
+    "question": "社会主义基本制度的确立极大地提高了工人阶级和广大劳动人民的积极性、创造性，为社会主义生产力的大发展开辟了广阔道路，不仅再次证明了马克思列宁主义的真理性，而且以其独创性的理论原则和经验总结丰富和发展了（）理论。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 70,
+    "type": "single_choice",
+    "question": "1978 年 5 月 10 日，中央党校内部刊物《理论动态》刊登（）一文。第二天，《光明日报》以特约评论员名义公开发表这篇文章，新华社向全国转发。这篇文章冲破了“两个凡是”的严重束缚，在全国引起强烈反响，推动了各条战线、各个领域拨乱反正的启动和开展。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 71,
+    "type": "single_choice",
+    "question": "毛泽东在《〈共产党人〉发刊词》中说，“这件伟大的工程也正在进行之中”，这里所说的“伟大的工程”是指()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 72,
+    "type": "single_choice",
+    "question": "“和平统一、一国两制”构想的提出，最早是针对（）提出来的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 73,
+    "type": "single_choice",
+    "question": "毛泽东指出：“中国民族和人民要彻底解放，必须实现国家工业化，而我们已作了的工作，还只是向这个方向刚才开步走。”下列各项中，不符合毛泽东所提出的工业化发展思路的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 74,
+    "type": "single_choice",
+    "question": "全面协调可持续中的“全面”是指发展要有全面性和（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 75,
+    "type": "single_choice",
+    "question": "毛泽东思想的活的灵魂是贯穿于毛泽东思想各个组成部分的立场、观点和方法，其基本方面不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 76,
+    "type": "single_choice",
+    "question": "中国近代历史的特殊性，决定了中国民主革命分为旧民主主义革命和新民主主义革命。新民主主义革命与社会主义革命性质不同，其表现不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 77,
+    "type": "single_choice",
+    "question": "党的七届二中全会描绘了新民主主义国家的制度蓝图，新民主主义国家的国体是()领导的以工农联盟为基础，包括小资产阶级、民族资产阶级和其他反帝反封建的人们在内的各革命阶级的联合专政。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 78,
+    "type": "single_choice",
+    "question": "关于对农业、手工业的社会主义改造中的自愿互利基本原则，下列做法中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 79,
+    "type": "single_choice",
+    "question": "社会主要矛盾是处于支配地位，在社会发展过程一定阶段上起主导作用的矛盾。在半殖民地半封建的近代中国，()是各种矛盾中最主要的矛盾。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 80,
+    "type": "single_choice",
+    "question": "2002 年 11 月 8 日至 14 日，（）在北京召开，大会将“三个代表”重要思想与马克思列宁主义、毛泽东思想和邓小平理论一道确立为党必须长期坚持的指导思想，并写入党章。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 81,
+    "type": "single_choice",
+    "question": "()以后，我们党把工作重点转移到经济建设上来，强调社会主义的根本任务是发展生产力。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 82,
+    "type": "single_choice",
+    "question": "（）使近代中国由独立的封建社会变成半殖民地半封建的社会，是中国革命的首要对象。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 83,
+    "type": "single_choice",
+    "question": "走中国特色社会主义政治发展道路，必须积极稳妥推进政治体制改革，政治体制改革是社会主义政治制度的()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 84,
+    "type": "single_choice",
+    "question": "新中国成立初期的国际形势有利于中国向社会主义过渡，其具体体现不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 85,
+    "type": "single_choice",
+    "question": "马克思主义是我们立党立国、兴党兴国的根本指导思想。关于坚持马克思主义，下列做法中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 86,
+    "type": "single_choice",
+    "question": "（）是新的社会生产力的代表，是中国革命最基本的动力。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 87,
+    "type": "single_choice",
+    "question": "20 世纪 60 年代前期，国际形势出现新的动荡，美国对()的侵略战争逐步扩大，苏联因大国沙文主义而把与中国的矛盾上升为冲突，我国周边形势日趋紧张。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 88,
+    "type": "single_choice",
+    "question": "我国对个体手工业的社会主义改造，采取了类似改造个体农业的逐步过渡的方法。以下各项中，与初级农业生产合作社在性质上相一致的过渡形式是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 89,
+    "type": "single_choice",
+    "question": "存在于新民主主义社会中的经济成分不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 90,
+    "type": "single_choice",
+    "question": "从 1949 年至 1952 年，党领导人民集中力量恢复国民经济，继续完成民主革命遗留的任务，其具体成就不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 91,
+    "type": "single_choice",
+    "question": "走“资本主义社会之路”，脱离了中国的客观实际，屡次被实践证明在中国“是完全行不通的”。近代中国不可能发展成为资本主义国家的原因不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 92,
+    "type": "single_choice",
+    "question": "半殖民地半封建社会的社会性质，决定了近代中国不可能是一个独立的民主国家，外部没有民族独立，而受帝国主义压迫;内部没有起码的资产阶级民主，反动统治阶级凭借强大的反革命武装对人民实行独裁恐怖统治。这种社会性质决定了中国革命的主要斗争形式是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 93,
+    "type": "single_choice",
+    "question": "在习近平新时代中国特色社会主义思想的指导下，中国共产党团结带领中国人民，创造了新时代中国特色社会主义的伟大成就。理解新时代最恰当的关键词是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 94,
+    "type": "single_choice",
+    "question": "实事求是，是毛泽东同志对马克思主义世界观和方法论所作的中国化表达。坚持实事求是的正确做法不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 95,
+    "type": "single_choice",
+    "question": "（）以后，我们党把工作重点转移到经济建设上来，强调社会主义的根本任务是发展生产力。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 96,
+    "type": "single_choice",
+    "question": "毛泽东曾明确地说，革命就是要反抗“那封建宗法性一切反动势力根本源泉之地主阶级，使中国大多数穷苦人民得享有经济幸福”。关于地主阶级，下列评价中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 97,
+    "type": "single_choice",
+    "question": "邓小平理论是逐步形成和发展起来的。邓小平理论逐步走向成熟始于()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 98,
+    "type": "single_choice",
+    "question": "在革命实践中，党不断积累丰富的经验，对中国革命的规律性认识趋于成熟，逐步形成了系统化的适合中国国情的新民主主义革命理论。在抗日战争时期，党制定（），使全党对中国革命基本问题的认识达到一致。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 99,
+    "type": "single_choice",
+    "question": "1994 年 9 月 25 日至 28 日，党的十四届四中全会在北京召开，全会通过了（），分析了党的建设面临的形势。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 100,
+    "type": "single_choice",
+    "question": "半殖民地半封建社会的民族资产阶级是一个带有两面性的阶级，新民主主义革命中，在对待民族资产阶级上，下列政策中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 101,
+    "type": "single_choice",
+    "question": "新民主主义社会在经济上实行国营经济、合作社经济、个体经济、私人资本主义经济和国家资本主义经济五种经济成分并存的经济制度。五种经济成分中，在国民经济中居于领导地位的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 102,
+    "type": "single_choice",
+    "question": "苏联解体以后，（）作为唯一的超级大国，极力使世界向单极化方向发展，谋求建立以其为领导的世界秩序。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 103,
+    "type": "single_choice",
+    "question": "文艺事业是党和人民的重要事业，文艺战线是党和人民的重要战线。发展先进文化，需要重视社会主义文艺事业的繁荣发展，下列做法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 104,
+    "type": "single_choice",
+    "question": "毛泽东在党的七大所作的政治报告()中，进一步把新民主主义的政治、经济和文化与党的基本纲领联系起来，进行了具体阐述。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 105,
+    "type": "single_choice",
+    "question": "毛泽东思想的活的灵魂是贯穿于毛泽东思想各个组成部分的立场、观点、方法，体现为实事求是、群众路线、独立自主三个基本方面，为党和人民事业发展提供了科学指引。坚持独立自主是中国共产党百年奋斗的十大历史经验之一。独立自主是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 106,
+    "type": "single_choice",
+    "question": "针对人民内部矛盾在具体实践中的不同情况，毛泽东提出了一系列具体方针、原则，其中不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 107,
+    "type": "single_choice",
+    "question": "统一战线是凝聚人心、汇聚力量的强大法宝。关于在新民主主义革命时期建立、巩固和发展统一战线，下列做法中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 108,
+    "type": "single_choice",
+    "question": "独立自主是中华民族精神之魂，是我们立党立国的重要原则。（）开启了我们党独立自主解决中国革命实际问题的新阶段，在最危急关头挽救了党、挽救了红军、挽救了中国革命。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 109,
+    "type": "single_choice",
+    "question": "土地改革是中国共产党在执政前后对中国传统土地制度及其社会关系进行的一次疾风暴雨式的巨大变革。土地改革的主要和直接任务，就是满足（）的要求。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 110,
+    "type": "single_choice",
+    "question": "在不同历史阶段，随着社会主要矛盾的变化，近代中国革命的主要对象有所不同，下列说法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 111,
+    "type": "single_choice",
+    "question": "马克思主义理论不是教条，而是行动指南。毛泽东在党的六届六中全会上，借用我国传统文化中的“()”命题，来提倡马克思主义同中国实际相结合的科学态度。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 112,
+    "type": "single_choice",
+    "question": "手工业社会主义改造通过手工业供销小组、手工业供销合作社、手工业生产合作社三种形式，逐步把大量分散的个体手工业者组织起来。关于手工业生产合作社，下列说法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 113,
+    "type": "single_choice",
+    "question": "新世纪新阶段，我国经济社会发展在人民生活上呈现出的新的阶段性特征不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 114,
+    "type": "single_choice",
+    "question": "毛泽东在（）中总结了中国革命两次胜利和两次失败的经验教训，提出了统一战线、武装斗争、党的建设是党在中国革命中战胜敌人的三个主要的法宝。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 115,
+    "type": "single_choice",
+    "question": "毛泽东思想形成和发展的实践基础是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 116,
+    "type": "single_choice",
+    "question": "在任何情况下都要牢牢把握社会主义初级阶段这个最大国情，推进任何方面的改革与发展都要立足这个最大实际。关于社会主义初级阶段的论断，下列理解中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 117,
+    "type": "single_choice",
+    "question": "在中国这样一个人口多、底子薄的农业大国推进社会主义工业化，无疑是一项长期、复杂、艰巨的伟大任务。中国共产党坚持社会主义改造与社会主义工业化同时并举的方针，在深刻的社会变革中的重要意义不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 118,
+    "type": "single_choice",
+    "question": "“和平统一、一国两制”构想的提出，最早是针对()提出来的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 119,
+    "type": "single_choice",
+    "question": "邓小平在领导改革开放和现代化建设这一新的革命过程中，不断提出和反复思考的首要的基本的理论问题是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 120,
+    "type": "single_choice",
+    "question": "“因为中国资产阶级根本上与剥削农民的豪绅地主相联结相混合，中国革命要推翻豪绅地主阶级，便不能不同时推翻资产阶级。”这一观点属于（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 121,
+    "type": "single_choice",
+    "question": "我国对个体手工业的社会主义改造，采取了类似改造个体农业的逐步过渡的方法。其中与农业社会主义改造中高级社在性质上相一致的手工业的社会主义改造的形式是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 122,
+    "type": "single_choice",
+    "question": "1927 年大革命失败后，党的工作重心开始转向（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 123,
+    "type": "single_choice",
+    "question": "1993 年 11 月 11 日至 14 日，党的十四届三中全会在北京召开，全会通过的（），勾画了建立社会主义市场经济体制的蓝图和基本框架。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 124,
+    "type": "single_choice",
+    "question": "1963 年 9 月 28 日，毛泽东在与日共中央政治局委员听涛克己的谈话中提出“两个中间地带”的战略思想，在这一思想中，第一个中间地带不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 125,
+    "type": "single_choice",
+    "question": "“什么是社会主义，怎样建设社会主义”是邓小平在领导改革开放和现代化建设过程中不断提出和反复思考的首要的基本的理论问题，搞清这一基本理论问题，关键是要（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 126,
+    "type": "single_choice",
+    "question": "（）明确把“不断谱写马克思主义中国化时代化新篇章”作为当代中国共产党人的庄严历史责任，并提出了继续推进马克思主义中国化时代化的新要求。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 127,
+    "type": "single_choice",
+    "question": "我国进入社会主义初级阶段的起点是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 128,
+    "type": "single_choice",
+    "question": "()通过的《中国共产党中央委员会关于建国以来党的若干历史问题的决议》对毛泽东和毛泽东思想的历史地位作出了科学的、实事求是的评价。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 129,
+    "type": "single_choice",
+    "question": "中国特色社会主义理论体系的开篇之作是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 130,
+    "type": "single_choice",
+    "question": "关于官僚资本主义，下列描述中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 131,
+    "type": "single_choice",
+    "question": "中国共产党从诞生之日起，就把民主集中制作为自己的组织原则，并用于指导党的全部活动。下列各项中，不符合民主集中制原则的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 132,
+    "type": "single_choice",
+    "question": "下列各项中，不属于人民内部矛盾的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 133,
+    "type": "single_choice",
+    "question": "党的十八大以来，以()同志为主要代表的中国共产党人创立了习近平新时代中国特色社会主义思想，谱写了新时代中国特色社会主义新篇章。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 134,
+    "type": "single_choice",
+    "question": "全面协调可持续是科学发展观的基本要求，关于全面协调可持续，下面理解中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 135,
+    "type": "single_choice",
+    "question": "当今世界，虽然资本主义制度通过自我调节还能为生产力的发展提供一定的空间，但社会主义取代资本主义是历史的必然趋势。在对待资本主义问题上，下列做法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 136,
+    "type": "single_choice",
+    "question": "实事求是是中国共产党人的基本思想方法、工作方法和领导方法，是党领导人民推动中国革命、建设、改革事业不断取得胜利的重要法宝。（）重新确立了实事求是的思想路线，彻底否定了“以阶级斗争为纲”的错误理论和实践。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 137,
+    "type": "single_choice",
+    "question": "（）通过的《中国共产党中央委员会关于建国以来党的若干历史问题的决议》对毛泽东和毛泽东思想的历史地位作出了科学的、实事求是的评价。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 138,
+    "type": "single_choice",
+    "question": "调查研究是谋事之基、成事之道。毛泽东在()中提出了“没有调查，没有发言权”的著名论断。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 139,
+    "type": "single_choice",
+    "question": "2001 年 7 月 1 日，江泽民在庆祝中国共产党成立（）周年大会上的讲话中全面阐述了“三个代表”重要思想的科学内涵和基本内容。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 140,
+    "type": "single_choice",
+    "question": "毛泽东思想作为马克思主义中国化时代化的第一个重大理论成果，是由一系列相互联系的重要理论观点所构成的完整的科学思想体系。这一科学思想体系所围绕的主题是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 141,
+    "type": "single_choice",
+    "question": "新世纪新阶段，我国经济社会发展呈现一系列新的阶段性特征，其具体不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 142,
+    "type": "single_choice",
+    "question": "党在过渡时期总路线的主要内容被概括为“一化三改”，也曾被比喻为鸟的“主体”和“两翼”。“主体”是指()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 143,
+    "type": "single_choice",
+    "question": "（）用新的思想观点，继承和发展了马克思主义，开拓了马克思主义新境界，把对社会主义的认识提高到新的科学水平，是中国特色社会主义理论体系的开篇之作。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 144,
+    "type": "single_choice",
+    "question": "官僚资本是中国资本主义经济的主体。没收官僚资本，具有民主革命和社会主义革命两重性质，其具有社会主义革命的性质是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 145,
+    "type": "single_choice",
+    "question": "2005 年 10 月 8 日至 11 日，党的十六届五中全会在北京召开，大会通过的()强调，要坚定不移地以科学发展观统领经济社会发展全局，坚持以人为本，转变发展观念、创新发展模式、提高发展质量，把经济社会发展切实转入全面协调可持续发展的轨道。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 146,
+    "type": "single_choice",
+    "question": "毛泽东在《〈共产党人〉发刊词》中说，“这件伟大的工程也正在进行之中”，这里所说的“伟大的工程”是指（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 147,
+    "type": "single_choice",
+    "question": "生产力是人类在生产实践中形成的改造和影响自然以使其适合社会需要的物质力量，（）是生产力中最活跃的因素。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 148,
+    "type": "single_choice",
+    "question": "毛泽东在党的七大所作的政治报告（）中，进一步把新民主主义的政治、经济和文化与党的基本纲领联系起来，进行了具体阐述。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 149,
+    "type": "single_choice",
+    "question": "邓小平指出：“我们建设社会主义的方向是完全正确的，但什么叫社会主义，怎样建设社会主义，还在模索之中。”关于搞清楚“什么是社会主义，怎样建设社会主义”，下列做法中正确的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "知识分子"
+      },
+      {
+        "label": "B",
+        "text": "小商人"
+      },
+      {
+        "label": "C",
+        "text": "买办分子"
+      },
+      {
+        "label": "D",
+        "text": "手工业者"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 153,
+    "type": "single_choice",
+    "question": "我国的农业合作化运动经历了互助组、初级农业生产合作社、高级农业生产合作社三个阶段。关于初级农业生产合作社，下列说法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "在互助组的基础上，将个体农民强制组织起来"
+      },
+      {
+        "label": "B",
+        "text": "以土地入股，耕畜、农具作价入社，由社实行统一经营"
+      },
+      {
+        "label": "C",
+        "text": "劳动产品分配采取按劳分配和土地入股分红相结合"
+      },
+      {
+        "label": "D",
+        "text": "具有半社会主义性质"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 154,
+    "type": "single_choice",
+    "question": "新闻舆论工作在当代国家治理、社会运行中发挥着重要作用，是实现国家战略目标、维护人民根本利益的不可替代的重要力量。新闻出版、广播影视要坚持团结稳定鼓劲、正面宣传为主，其具体做法不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "宣传科学理论"
+      },
+      {
+        "label": "B",
+        "text": "传播先进文化"
+      },
+      {
+        "label": "C",
+        "text": "弘扬社会正气"
+      },
+      {
+        "label": "D",
+        "text": "传递浮躁心态"
+      },
+      {
+        "label": "A",
+        "text": "以美国为首的霸权主义和强权政治维护了世界安宁"
+      },
+      {
+        "label": "B",
+        "text": "美国作为唯一的超级大国，极力使世界向单极化方向发展"
+      },
+      {
+        "label": "C",
+        "text": "发生了东欧剧变、苏联解体等重大事件"
+      },
+      {
+        "label": "D",
+        "text": "恐怖主义危害上升"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 156,
+    "type": "single_choice",
+    "question": "20 世纪 80 年代末 90 年代初，我国社会主义事业的发展面临新的巨大困难和压力，我们党又处在一个重大历史关头。关于当时的国际背景，下列说法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "以美国为首的霸权主义和强权政治维护了世界安宁"
+      },
+      {
+        "label": "B",
+        "text": "美国作为唯一的超级大国，极力使世界向单极化方向发展"
+      },
+      {
+        "label": "C",
+        "text": "发生了东欧剧变、苏联解体等重大事件"
+      },
+      {
+        "label": "D",
+        "text": "恐怖主义危害上升"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 157,
+    "type": "single_choice",
+    "question": "中国特色社会主义理论体系形成发展的实践基础是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "国际形势的深刻变化和世界发展的新趋势B、 建设社会主义正反两方面的历史经验"
+      },
+      {
+        "label": "C",
+        "text": "我国发展的历史方位D、 改革开放和社会主义现代化建设实践"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 158,
+    "type": "single_choice",
+    "question": "改革发展稳定是我国社会主义现代化建设的三个重要支点。关于改革、发展、稳定的关系，下列说法中错误的是（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "没有改革，就不可能走出一条建设中国特色社会主义的正确道路B、没有发展，就不可能实现现代化"
+      },
+      {
+        "label": "C",
+        "text": "没有稳定，改革和发展都无从进行D、 改革的力度、发展的速度可以超过社会可承受的程度"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 159,
+    "type": "single_choice",
+    "question": "在马克思主义政党领导下，人民政权可以通过和平赎买等方式完成社会主义改造，建立起社会主义基本经济制度。我国能够采取赎买的方式对资本主义工商业进行和平改造的原因不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "民族资产阶级拥护中国共产党的领导、拥护宪法、愿意接受社会主义改造"
+      },
+      {
+        "label": "B",
+        "text": "中国共产党与民族资产阶级长期保持着统一战线的关系"
+      },
+      {
+        "label": "C",
+        "text": "我国建立了强大的社会主义国营经济并掌握了国家的经济命脉"
+      },
+      {
+        "label": "D",
+        "text": "我国工人阶级和民族资产阶级之间不存在矛盾"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 160,
+    "type": "single_choice",
+    "question": "毛泽东指出：“谁是我们的敌人？谁是我们的朋友？这个问题是革命的首要问题。”近代中国革命的主要敌人不包括（）。",
+    "options": [
+      {
+        "label": "A",
+        "text": "帝国主义"
+      },
+      {
+        "label": "B",
+        "text": "封建主义"
+      },
+      {
+        "label": "C",
+        "text": "官僚资本主义"
+      },
+      {
+        "label": "D",
+        "text": "民族资产阶级"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 162,
+    "type": "single_choice",
+    "question": "20 世纪 60 年代，为满足备战需要、改变我国经济发展战略布局，国家启动“三线建设”。下列省区中，不属于“三线”的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "云南"
+      },
+      {
+        "label": "B",
+        "text": "贵州"
+      },
+      {
+        "label": "C",
+        "text": "甘肃"
+      },
+      {
+        "label": "D",
+        "text": "广东"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 163,
+    "type": "single_choice",
+    "question": "新中国成立后，在毛泽东思想的指导下，中国共产党团结带领中国人民，创造了社会主义革命和建设的伟大成就，实现了中华民族有史以来最为广泛而深刻的社会变革，实现了一穷二白、人口众多的东方大国大步迈进社会主义社会的伟大飞跃，为实现中华民族伟大复兴奠定了根本政治前提和制度基础。描述这个历史时期最恰当的关键词是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "浴血奋战、百折不挠"
+      },
+      {
+        "label": "B",
+        "text": "自力更生、发愤图强"
+      },
+      {
+        "label": "C",
+        "text": "解放思想、锐意进取"
+      },
+      {
+        "label": "D",
+        "text": "自信自强、守正创新"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 164,
+    "type": "single_choice",
+    "question": "在中国抗日战争即将进入相持阶段的紧要关头，毛泽东在党的六届六中全会上作()的报告，全面总结了全国抗战以来的基本经验，第一次向全党提出“马克思主义中国化”的任务。",
+    "options": [
+      {
+        "label": "A",
+        "text": "《论新阶段》"
+      },
+      {
+        "label": "B",
+        "text": "《论联合政府》"
+      },
+      {
+        "label": "C",
+        "text": "《愚公移山》"
+      },
+      {
+        "label": "D",
+        "text": "《论人民民主专政》"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 165,
+    "type": "single_choice",
+    "question": "总路线是党和国家在某个历史阶段制定各方面具体工作路线和政策的总依据。关于新民主主义革命的总路线，下列理解中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "新民主主义革命是无产阶级领导的革命B、 新民主主义革命是资产阶级领导的革命"
+      },
+      {
+        "label": "C",
+        "text": "新民主主义革命是人民大众的革命"
+      },
+      {
+        "label": "D",
+        "text": "新民主主义革命是反对帝国主义、封建主义和官僚资本主义的革命"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 166,
+    "type": "single_choice",
+    "question": "《论十大关系》是以毛泽东为主要代表的中国共产党人开始探索中国自己的社会主义建设道路的标志。毛泽东在《论十大关系》中提出的中国社会主义建设的基本方针是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "不要四面出击B、 百花齐放、百家争鸣"
+      },
+      {
+        "label": "C",
+        "text": "“两个转变”并举D、 实现工业、农业、国防和科学技术的现代化"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 167,
+    "type": "single_choice",
+    "question": "中国革命的胜利，主要是依靠中国共产党所领导的与广大人民群众血肉",
+    "options": [
+      {
+        "label": "A",
+        "text": "相连的新型人民军队"
+      },
+      {
+        "label": "A",
+        "text": "把政治工作放在一切工作的首位B、 坚持中国共产党对军队的绝对领导"
+      },
+      {
+        "label": "C",
+        "text": "坚持全心全意为人民服务D、 坚持以马克思主义为指导"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 168,
+    "type": "single_choice",
+    "question": "苏联解体以后，以()为首的霸权主义和强权政治导致世界很不安宁，恐怖主义危害上升，一些地区的冲突和争端时起时伏。",
+    "options": [
+      {
+        "label": "A",
+        "text": "美国"
+      },
+      {
+        "label": "B",
+        "text": "德国"
+      },
+      {
+        "label": "C",
+        "text": "英国"
+      },
+      {
+        "label": "D",
+        "text": "印度"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 169,
+    "type": "single_choice",
+    "question": "生产力是推动社会进步的最活跃、最革命的要素，()是发展生产力的决定因素。",
+    "options": [
+      {
+        "label": "A",
+        "text": "文化发展进步"
+      },
+      {
+        "label": "B",
+        "text": "科技进步和创新"
+      },
+      {
+        "label": "C",
+        "text": "企业数量增长"
+      },
+      {
+        "label": "D",
+        "text": "人口总数稳定"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 170,
+    "type": "single_choice",
+    "question": "在第一次国共合作的大革命时期，中国革命的主要对象是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "帝国主义支持下的北洋军阀B、 国民党新军阀"
+      },
+      {
+        "label": "C",
+        "text": "日本帝国主义D、 美帝国主义支持下的国民党反动派"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 171,
+    "type": "single_choice",
+    "question": "()开辟了世界无产阶级社会主义革命的新纪元，标志着人类历史开始了由资本主义向社会主义转变的进程。",
+    "options": [
+      {
+        "label": "A",
+        "text": "法国大革命的胜利"
+      },
+      {
+        "label": "B",
+        "text": "马克思主义的创立"
+      },
+      {
+        "label": "C",
+        "text": "俄国十月革命的胜利"
+      },
+      {
+        "label": "D",
+        "text": "中国共产党的成立"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 172,
+    "type": "single_choice",
+    "question": "半殖民地半封建社会的社会性质，决定了近代中国不可能是一个独立的民主国家，外部没有民族独立，而受帝国主义压迫;内部没有起码的资产阶级民主，反动统治阶级凭借强大的反革命武装对人民实行独裁恐怖统治。这种社会性质决定了中国革命的主要斗争形式是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "争取民主"
+      },
+      {
+        "label": "B",
+        "text": "农民运动"
+      },
+      {
+        "label": "C",
+        "text": "武装斗争"
+      },
+      {
+        "label": "D",
+        "text": "工人运动"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 173,
+    "type": "single_choice",
+    "question": "马克思、恩格斯在《共产党宣言》中指出:“工人革命的第一步就是使()上升为统治阶级，争得民主。”",
+    "options": [
+      {
+        "label": "A",
+        "text": "无产阶级"
+      },
+      {
+        "label": "B",
+        "text": "大资产阶级"
+      },
+      {
+        "label": "C",
+        "text": "农民阶级"
+      },
+      {
+        "label": "D",
+        "text": "城市小资产阶级"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 174,
+    "type": "single_choice",
+    "question": "在抗日战争时期，中国革命的主要对象是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "帝国主义支持下的北洋军阀B、 国民党新军阀"
+      },
+      {
+        "label": "C",
+        "text": "日本帝国主义D、 美帝国主义支持下的国民党反动派"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 175,
+    "type": "single_choice",
+    "question": "坚持()的结合，是社会主义市场经济的特色所在、优势所在。",
+    "options": [
+      {
+        "label": "A",
+        "text": "社会主义制度与市场经济B、 资本主义制度与市场经济"
+      },
+      {
+        "label": "C",
+        "text": "社会主义制度与计划经济D、 资本主义制度与计划经济"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 176,
+    "type": "single_choice",
+    "question": "中国特色社会主义理论体系的开篇之作是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "毛泽东思想"
+      },
+      {
+        "label": "B",
+        "text": "邓小平理论"
+      },
+      {
+        "label": "C",
+        "text": "“三个代表”重要思想"
+      },
+      {
+        "label": "D",
+        "text": "科学发展观"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 177,
+    "type": "single_choice",
+    "question": "在毛泽东思想的指导下，中国共产党团结带领中国人民，创造了新民主主义革命的伟大成就，建立了人民当家作主的中华人民共和国，实现了民族独立、人民解放。以下最适合用来形容这段历史的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "浴血奋战、百折不挠"
+      },
+      {
+        "label": "B",
+        "text": "自力更生、发愤图强"
+      },
+      {
+        "label": "C",
+        "text": "解放思想、锐意进取"
+      },
+      {
+        "label": "D",
+        "text": "自信自强、守正创新"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 178,
+    "type": "single_choice",
+    "question": "党建立、巩固和发展统一战线，要正确对待资产阶级，尤其是民族资产阶级。无产阶级在同资产阶级的联盟中必须实行的方针是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "又联合又斗争"
+      },
+      {
+        "label": "B",
+        "text": "“一切经过统一战线”"
+      },
+      {
+        "label": "C",
+        "text": "“一切服从统一战线”"
+      },
+      {
+        "label": "D",
+        "text": "团结—批评—团结"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 179,
+    "type": "single_choice",
+    "question": "()是科学发展观的核心立场，集中体现了马克思主义的基本原理，体现了我们党全心全意为人民服务的根本宗旨和推动经济社会发展的根本目的，是社会主义的本质特征。",
+    "options": [
+      {
+        "label": "A",
+        "text": "以人为本"
+      },
+      {
+        "label": "B",
+        "text": "单纯追求经济增长"
+      },
+      {
+        "label": "C",
+        "text": "注重多出快出政绩"
+      },
+      {
+        "label": "D",
+        "text": "形式主义"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 180,
+    "type": "single_choice",
+    "question": "()的胜利开辟了世界无产阶级社会主义革命的新时代，也给中国送来了马克思列宁主义。",
+    "options": [
+      {
+        "label": "A",
+        "text": "法国大革命"
+      },
+      {
+        "label": "B",
+        "text": "俄国十月革命"
+      },
+      {
+        "label": "C",
+        "text": "英国资产阶级革命"
+      },
+      {
+        "label": "D",
+        "text": "美国独立战争"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 181,
+    "type": "single_choice",
+    "question": "统一战线是无产阶级政党策略思想的重要内容。无产阶级及其政党在统一战线中必须坚持的原则是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "“一切经过统一战线”"
+      },
+      {
+        "label": "B",
+        "text": "“一切服从统一战线”"
+      },
+      {
+        "label": "C",
+        "text": "斗争到底"
+      },
+      {
+        "label": "D",
+        "text": "独立自主"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 182,
+    "type": "single_choice",
+    "question": "恩格斯指出:“无产阶级是指没有自己的生产资料，因而不得不靠出卖劳动力来维持生活的现代雇佣工人阶级。”关于近代中国的无产阶级，下列描述中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "是近代中国最进步的阶级B、 伴随着外国资本主义在中国直接经营企业而产生"
+      },
+      {
+        "label": "C",
+        "text": "是新的社会生产力的代表D、 其产生与中国民族工业的产生和发展无关"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 184,
+    "type": "single_choice",
+    "question": "新世纪新阶段，我国经济社会发展呈现一系列新的阶段性特征，其具体不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 185,
+    "type": "single_choice",
+    "question": "新世纪新阶段，我国经济社会发展在人民生活上呈现出的新的阶段性特征不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 186,
+    "type": "single_choice",
+    "question": "毛泽东曾明确地说，革命就是要反抗“那封建宗法性一切反动势力根本源泉之地主阶级，使中国大多数穷苦人民得享有经济幸福”。关于地主阶级，下列评价中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 187,
+    "type": "single_choice",
+    "question": "1953 年 2 月，中央作出《关于农业生产互助合作的决议》，要求在农村普遍成立社会主义萌芽性质的互助组。关于农业互助组，下列说法中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 188,
+    "type": "single_choice",
+    "question": "马克思主义不仅深刻改变了世界，也深刻改变了中国。在马克思列宁主义同中国工人运动的紧密结合中，中国共产党在()年应运而生。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 189,
+    "type": "single_choice",
+    "question": "城市小资产阶级是无产阶级的可靠同盟者。下列各项中，不属于城市小资产阶级的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 190,
+    "type": "single_choice",
+    "question": "中国革命的一些基本理论和实践问题都与农民问题紧密地联系着。中国共产党成为农民和一切革命民主派的领导者的原因不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 191,
+    "type": "single_choice",
+    "question": "社会主要矛盾是处于支配地位，在社会发展过程一定阶段上起主导作用的矛盾。在半殖民地半封建的近代中国，()是各种矛盾中最主要的矛盾。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 192,
+    "type": "single_choice",
+    "question": "20 世纪 50 年代，我国在对资本主义工商业进行社会主义改造的过程中，创造了一系列国家资本主义具体形式。以下不属于国家资本主义具体形式的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 193,
+    "type": "single_choice",
+    "question": "邓小平理论是中国特色社会主义理论体系的开篇之作。中国共产党正式提出“邓小平理论”这一概念，是在()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 194,
+    "type": "single_choice",
+    "question": "实现祖国完全统一是全体中华儿女的共同愿望，是民族复兴的题中之义。1979 年元旦，全国人大常委会发表()，郑重宣示了争取祖国和平统一的大政方针。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 195,
+    "type": "single_choice",
+    "question": "统一战线是凝聚人心、汇聚力量的强大法宝。关于在新民主主义革命时期建立、巩固和发展统一战线，下列做法中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 196,
+    "type": "single_choice",
+    "question": "关于反对封建主义，下列理解中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 197,
+    "type": "single_choice",
+    "question": "20 世纪 60 年代前期，国际形势出现新的动荡，美国对()的侵略战争逐步扩大，苏联因大国沙文主义而把与中国的矛盾上升为冲突，我国周边形势日趋紧张。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 198,
+    "type": "single_choice",
+    "question": "社会主义基本制度的确立极大地提高了工人阶级和广大劳动人民的积极性、创造性，为社会主义生产力的大发展开辟了广阔道路，不仅再次证明了马克思列宁主义的真理性，而且以其独创性的理论原则和经验总结丰富和发展了()理论。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 199,
+    "type": "single_choice",
+    "question": "“和平统一、一国两制”构想的提出，最早是针对()提出来的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 200,
+    "type": "single_choice",
+    "question": "要建设一个广大群众性的、马克思主义的无产阶级政党，是一项艰巨的任务，必须不断地结合革命形势的发展需要加强党的建设。毛泽东思想关于党的建设理论中，始终放在党的建设的首位的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 201,
+    "type": "single_choice",
+    "question": "毛泽东思想的活的灵魂是贯穿于毛泽东思想各个组成部分的立场、观点和方法，其基本方面不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 202,
+    "type": "single_choice",
+    "question": "实现工业化是中国近代以来历史发展的必然要求，也是民族独立和国家富强的必要条件。走中国工业化道路，必须采取正确的经济建设方针，其中不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 203,
+    "type": "single_choice",
+    "question": "2002 年 11 月 8 日至 14 日，()在北京召开，大会将“三个代表”重要思想与马克思列宁主义、毛泽东思想和邓小平理论一道确立为党必须长期坚持的指导思想，并写入党章。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 204,
+    "type": "single_choice",
+    "question": "1974 年 4 月 10 日邓小平在联合国大会第六届特别会议上发言，系统阐述毛泽东关于“三个世界”划分的战略思想和我国的对外政策。在这一思想中，不属于第三世界的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 205,
+    "type": "single_choice",
+    "question": "2007 年 10 月 15 日至 21 日，()在北京召开，大会把科学发展观写入党章，科学发展观进一步走向成熟。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 206,
+    "type": "single_choice",
+    "question": "()使近代中国由独立的封建社会变成半殖民地半封建的社会，是中国革命的首要对象。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 207,
+    "type": "single_choice",
+    "question": "公有制经济是全体人民的宝贵财富，关于公有制的主体地位，以下说法错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 208,
+    "type": "single_choice",
+    "question": "中国民主主义革命经历了旧民主主义革命和新民主主义革命两个阶段，“旧”阶段转变到“新”阶段的根本标志是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 209,
+    "type": "single_choice",
+    "question": "邓小平发表的()的重要讲话，实际上是党的十一届三中全会的主题报告，是开辟新时期新道路的宣言书，标志着党重新确立了马克思主义的思想路线、政治路线和组织路线。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 210,
+    "type": "single_choice",
+    "question": "实事求是，是毛泽东同志对马克思主义世界观和方法论所作的中国化表达。坚持实事求是的正确做法不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 211,
+    "type": "single_choice",
+    "question": "()以后，我们党把工作重点转移到经济建设上来，强调社会主义的根本任务是发展生产力。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 212,
+    "type": "single_choice",
+    "question": "进入新世纪新阶段，面对进一步推进发展的艰巨任务和挑战，我们党在认真总结历史经验的基础上，对发展问题作出了新的深入思考。科学发展观对()等重大问题作出了新的科学回答，把我们对中国特色社会主义规律的认识提高到新的水平。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 213,
+    "type": "single_choice",
+    "question": "在革命实践中，党不断积累丰富的经验，对中国革命的规律性认识趋于成熟，逐步形成了系统化的适合中国国情的新民主主义革命理论。在抗日战争时期，党制定()，使全党对中国革命基本问题的认识达到一致。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 214,
+    "type": "single_choice",
+    "question": "马克思主义理论不是教条，而是行动指南。毛泽东在党的六届六中全会上，借用我国传统文化中的“()”命题，来提倡马克思主义同中国实际相结合的科学态度。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 215,
+    "type": "single_choice",
+    "question": "中华文明具有突出的统一性，国家统一永远是中国核心利益的核心。1981 年 9 月 30 日，()发表关于台湾回归祖国，实现和平统一的方针政策的谈话，进一步阐明了实现和平统一的九条方针政策。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 216,
+    "type": "single_choice",
+    "question": "增强思想引领力，就要高度重视理论武装工作。在()时期，党开展延安整风，收到巨大成效，提高了全党的马克思主义理论水平。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 217,
+    "type": "single_choice",
+    "question": "党的十三届四中全会以后，以()同志为主要代表的中国共产党人形成的“三个代表”重要思想，推动了中国特色社会主义理论体系的跨世纪发展。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 218,
+    "type": "single_choice",
+    "question": "()领导的辛亥革命推翻了统治中国几千年的君主专制制度，但未能改变中国半殖民地半封建的社会性质和中国人民的悲惨命运。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 219,
+    "type": "single_choice",
+    "question": "2005 年 10 月 8 日至 11 日，党的十六届五中全会在北京召开，大会通过的()强调，要坚定不移地以科学发展观统领经济社会发展全局，坚持以人为本，转变发展观念、创新发展模式、提高发展质量，把经济社会发展切实转入全面协调可持续发展的轨道。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 220,
+    "type": "single_choice",
+    "question": "新世纪新阶段，我国经济社会发展在协调发展上呈现出的新的阶段性特征不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 221,
+    "type": "single_choice",
+    "question": "20 世纪 50 年代中期，毛泽东明确提出要走一条有别于苏联的中国工业化道路。走中国工业化道路主要是强调要正确处理()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 222,
+    "type": "single_choice",
+    "question": "新中国成立初期，随着全国土地改革的基本完成，国内的主要矛盾是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 223,
+    "type": "single_choice",
+    "question": "“因为中国资产阶级根本上与剥削农民的豪绅地主相联结相混合，中国革命要推翻豪绅地主阶级，便不能不同时推翻资产阶级。”这一观点属于()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 224,
+    "type": "single_choice",
+    "question": "官僚资本是中国资本主义经济的主体。没收官僚资本，具有民主革命和社会主义革命两重性质，其具有社会主义革命的性质是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 225,
+    "type": "single_choice",
+    "question": "处理国与国之间的关系，()是最好的方式。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 226,
+    "type": "single_choice",
+    "question": "只有到了社会主义社会和共产主义社会，社会主要矛盾才能不以阶级矛盾的方式体现出来。党在八大前后，特别是毛泽东在 1957 年 2 月所作的()的报告，系统论述了社会主义社会矛盾的理论。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "正确",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 227,
+    "type": "single_choice",
+    "question": "走“资本主义社会之路”，脱离了中国的客观实际，屡次被实践证明在中国“是完全行不通的”。近代中国不可能发展成为资本主义国家的原因不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 228,
+    "type": "single_choice",
+    "question": "中国共产党从诞生之日起，就把民主集中制作为自己的组织原则，并用于指导党的全部活动。下列各项中，不符合民主集中制原则的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 229,
+    "type": "single_choice",
+    "question": "当今世界，虽然资本主义制度通过自我调节还能为生产力的发展提供一定的空间，但社会主义取代资本主义是历史的必然趋势。在对待资本主义问题上，下列做法中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 230,
+    "type": "single_choice",
+    "question": "中国共产党在革命实践中不断积累丰富的经验，对近代中国革命的规律性认识趋于成熟，逐步形成了系统化的适合中国国情的()革命理论。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 231,
+    "type": "single_choice",
+    "question": "()通过的《中国共产党中央委员会关于建国以来党的若干历史问题的决议》对毛泽东和毛泽东思想的历史地位作出了科学的、实事求是的评价。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 232,
+    "type": "single_choice",
+    "question": "我国对资本主义工商业的社会主义改造，采取了从低级到高级的国家资本主义的过渡形式。其中第二步主要实行个别企业的公私合营，这些企业的性质()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 233,
+    "type": "single_choice",
+    "question": "()用新的思想观点，继承和发展了马克思主义，开拓了马克思主义新境界，把对社会主义的认识提高到新的科学水平，是中国特色社会主义理论体系的开篇之作。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 234,
+    "type": "single_choice",
+    "question": "毛泽东在《〈共产党人〉发刊词》中说，“这件伟大的工程也正在进行之中”，这里所说的“伟大的工程”是指()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 235,
+    "type": "single_choice",
+    "question": "1979 年 3 月，邓小平在党的理论工作务虚会上发表()的讲话，讲话郑重表明，中国共产党所领导的改革开放从一开始就具有明确的社会主义方向。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 236,
+    "type": "single_choice",
+    "question": "党的十八大以来，以()同志为主要代表的中国共产党人创立了习近平新时代中国特色社会主义思想，谱写了新时代中国特色社会主义新篇章。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 237,
+    "type": "single_choice",
+    "question": "社会主义基本制度的确立为当代中国的一切发展进步提供了根本政治保障，伴随着社会经济制度和社会经济结构的根本变化，我国社会的阶级关系也发生了根本的变化，其具体表现不包括()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 238,
+    "type": "single_choice",
+    "question": "20 世纪 80 年代末 90 年代初，我国社会主义事业的发展面临新的巨大困难和压力，我们党又处在一个重大历史关头。关于当时的国际背景，下列说法中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 239,
+    "type": "single_choice",
+    "question": "毛泽东在《新民主主义论》中指出，只有获得群众认可的文化才有普及的价值，只有体现出大众性特点的文化才有存在的意义。关于新民主主义文化是大众的，下列理解中错误的是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 240,
+    "type": "single_choice",
+    "question": "中国共产党在领导人民革命的过程中，积累了丰富的经验，锻造出了有效的克敌制胜的武器。武装斗争就是中国共产党在中国革命中战胜敌人的重要法宝之一，其实质是()。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 241,
+    "type": "single_choice",
+    "question": "新中国的社会主义建设从学习苏联起步是符合逻辑的，但我们党很快就察觉到苏联在社会主义建设中的缺陷和不足，认识到苏联模式的局限。在()中，毛泽东明确提出了中国工业化道路的问题，主要是指重工业、轻工业和农业的发展关系问题，要走一条有别于苏联的中国工业化道路。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  }
+]

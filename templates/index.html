@@ -1,0 +1,1689 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>毛概刷题系统</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', 'PingFang SC', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .question-container {
+            margin-bottom: 30px;
+        }
+
+        .question-number {
+            color: #667eea;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .question-text {
+            font-size: 20px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .options {
+            margin-bottom: 30px;
+        }
+
+        .option {
+            display: flex;
+            align-items: flex-start;
+            padding: 15px;
+            margin-bottom: 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s;
+            background: #f9f9f9;
+        }
+
+        .option:hover {
+            border-color: #667eea;
+            background: #f0f0ff;
+            transform: translateX(5px);
+        }
+
+        .option.selected {
+            border-color: #667eea;
+            background: #e8e8ff;
+        }
+
+        .option.correct {
+            border-color: #4caf50;
+            background: #e8f5e9;
+        }
+
+        .option.wrong {
+            border-color: #f44336;
+            background: #ffebee;
+        }
+
+        .option input[type="radio"] {
+            margin-right: 12px;
+            margin-top: 3px;
+            cursor: pointer;
+        }
+
+        .option-label {
+            font-weight: 600;
+            color: #667eea;
+            margin-right: 10px;
+            min-width: 30px;
+        }
+
+        .option-text {
+            flex: 1;
+            color: #333;
+            line-height: 1.5;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            flex: 1;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-secondary {
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        .btn-secondary:hover {
+            background: #e0e0e0;
+        }
+
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .explanation {
+            margin-top: 20px;
+            padding: 20px;
+            background: #f5f5f5;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            display: none;
+        }
+
+        .explanation.show {
+            display: block;
+        }
+
+        .explanation-title {
+            font-weight: 600;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .explanation-text {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .ai-analysis {
+            margin-top: 20px;
+            padding: 20px;
+            background: linear-gradient(135deg, #f0f4ff 0%, #e8f0ff 100%);
+            border-radius: 10px;
+            border-left: 4px solid #4a90e2;
+            display: none;
+        }
+
+        .ai-analysis.show {
+            display: block;
+        }
+
+        .ai-analysis.loading {
+            border-left-color: #ffa500;
+        }
+
+        .ai-analysis-title {
+            font-weight: 600;
+            color: #4a90e2;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .ai-analysis-text {
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .ai-loading {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #666;
+        }
+
+        .spinner {
+            border: 2px solid #f3f3f3;
+            border-top: 2px solid #4a90e2;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 2px solid #e0e0e0;
+        }
+
+        .nav-btn {
+            padding: 12px 25px;
+            border: 2px solid #667eea;
+            background: white;
+            color: #667eea;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .nav-btn:hover:not(:disabled) {
+            background: #667eea;
+            color: white;
+        }
+
+        .nav-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .question-counter {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 50px;
+            color: #666;
+        }
+
+        .error {
+            text-align: center;
+            padding: 50px;
+            color: #f44336;
+        }
+
+        .question-selector {
+            position: fixed;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            max-width: 300px;
+            max-height: 70vh;
+            overflow-y: auto;
+            z-index: 1000;
+            display: none;
+        }
+
+        .question-selector.show {
+            display: block;
+        }
+
+        .selector-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        .selector-title {
+            font-weight: 600;
+            color: #667eea;
+            font-size: 16px;
+        }
+
+        .close-btn {
+            background: #f5f5f5;
+            border: none;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            font-size: 18px;
+            color: #666;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s;
+        }
+
+        .close-btn:hover {
+            background: #e0e0e0;
+        }
+
+        .question-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 8px;
+        }
+
+        .question-item {
+            aspect-ratio: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+            transition: all 0.3s;
+            background: white;
+            color: #333;
+        }
+
+        .question-item:hover {
+            border-color: #667eea;
+            background: #f0f0ff;
+            transform: scale(1.05);
+        }
+
+        .question-item.current {
+            border-color: #667eea;
+            background: #667eea;
+            color: white;
+        }
+
+        .question-item.answered {
+            background: #e8f5e9;
+            border-color: #4caf50;
+        }
+
+        .question-item.correct {
+            background: #c8e6c9;
+            border-color: #4caf50;
+        }
+
+        .question-item.wrong {
+            background: #ffcdd2;
+            border-color: #f44336;
+        }
+
+        .toggle-selector-btn {
+            position: fixed;
+            right: 20px;
+            top: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            padding: 12px 20px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+            z-index: 999;
+            transition: all 0.3s;
+        }
+
+        .toggle-selector-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.5);
+        }
+
+        .jump-input-container {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .jump-input {
+            flex: 1;
+            padding: 8px 12px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .jump-input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .jump-btn {
+            padding: 8px 15px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .jump-btn:hover {
+            background: #5568d3;
+        }
+
+        @media (max-width: 1200px) {
+            .question-selector {
+                right: 10px;
+                max-width: 250px;
+            }
+        }
+
+        .wrong-questions-panel {
+            position: fixed;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            max-width: 400px;
+            width: 90%;
+            max-height: 70vh;
+            z-index: 1000;
+            display: none;
+            flex-direction: column;
+        }
+
+        .wrong-questions-panel.show {
+            display: flex;
+        }
+
+        .wrong-questions-panel .selector-header {
+            flex-shrink: 0;
+            margin-bottom: 15px;
+        }
+
+        .wrong-questions-panel > div:not(.selector-header) {
+            flex-shrink: 0;
+        }
+
+        #wrong-questions-list {
+            flex: 1;
+            overflow-y: auto;
+            overflow-x: hidden;
+            min-height: 0;
+            max-height: calc(70vh - 200px);
+            margin-bottom: 15px;
+            padding-right: 5px;
+        }
+
+        #wrong-questions-list::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        #wrong-questions-list::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        #wrong-questions-list::-webkit-scrollbar-thumb {
+            background: #888;
+            border-radius: 10px;
+        }
+
+        #wrong-questions-list::-webkit-scrollbar-thumb:hover {
+            background: #555;
+        }
+
+        .wrong-question-item {
+            padding: 15px;
+            margin-bottom: 10px;
+            border: 2px solid #ffcdd2;
+            border-radius: 10px;
+            background: #ffebee;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .wrong-question-item:hover {
+            border-color: #f44336;
+            background: #ffcdd2;
+            transform: translateX(-5px);
+        }
+
+        .wrong-question-id {
+            font-weight: 600;
+            color: #f44336;
+            margin-bottom: 5px;
+        }
+
+        .wrong-question-text {
+            color: #333;
+            font-size: 14px;
+            line-height: 1.4;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .wrong-questions-empty {
+            text-align: center;
+            padding: 40px 20px;
+            color: #999;
+        }
+
+        .clear-wrong-btn {
+            flex-shrink: 0;
+            margin-top: 0;
+            padding: 10px 20px;
+            background: #f44336;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            width: 100%;
+            transition: all 0.3s;
+        }
+
+        .clear-wrong-btn:hover {
+            background: #d32f2f;
+        }
+
+        @media (max-width: 1200px) {
+            .wrong-questions-panel {
+                right: 10px;
+                max-width: 350px;
+            }
+        }
+
+        .question-type-selector {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .type-selector-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .type-buttons {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 10px;
+        }
+
+        .type-btn {
+            padding: 12px 20px;
+            border: 2px solid #e0e0e0;
+            background: #f9f9f9;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.3s;
+            text-align: center;
+            position: relative;
+        }
+
+        .type-btn:hover {
+            border-color: #667eea;
+            background: #f0f0ff;
+            transform: translateY(-2px);
+        }
+
+        .type-btn.active {
+            border-color: #667eea;
+            background: #667eea;
+            color: white;
+        }
+
+        .type-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: #f44336;
+            color: white;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .type-btn.active .type-count {
+            background: white;
+            color: #667eea;
+        }
+
+        .parse-controls {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .parse-btn {
+            background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            padding: 15px 30px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin: 5px;
+        }
+
+        .parse-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+        }
+
+        .parse-btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .upload-section {
+            margin-top: 15px;
+            padding: 15px;
+            border: 2px dashed #e0e0e0;
+            border-radius: 10px;
+            background: #f9f9f9;
+        }
+
+        .upload-input {
+            display: none;
+        }
+
+        .upload-label {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .upload-label:hover {
+            background: #5568d3;
+        }
+    </style>
+</head>
+<body>
+    <button class="toggle-selector-btn" onclick="toggleQuestionSelector()">📋 题目列表</button>
+    <button class="toggle-selector-btn" onclick="toggleWrongQuestions()" style="top: 80px;">❌ 错题集 (<span id="wrong-count">0</span>)</button>
+    
+    <div class="question-selector" id="question-selector">
+        <div class="selector-header">
+            <div class="selector-title">选择题目</div>
+            <button class="close-btn" onclick="toggleQuestionSelector()">×</button>
+        </div>
+        <div class="jump-input-container">
+            <input type="number" class="jump-input" id="jump-input" placeholder="输入题号" min="1">
+            <button class="jump-btn" onclick="jumpToQuestion()">跳转</button>
+        </div>
+        <div class="question-grid" id="question-grid"></div>
+    </div>
+
+    <div class="wrong-questions-panel" id="wrong-questions-panel">
+        <div class="selector-header">
+            <div class="selector-title">❌ 错题集</div>
+            <button class="close-btn" onclick="toggleWrongQuestions()">×</button>
+        </div>
+        <div style="margin-bottom: 15px; flex-shrink: 0;">
+            <button class="jump-btn" onclick="viewWrongQuestionsOnly()" style="width: 100%;">📖 切换（错题/所有题目）</button>
+        </div>
+        <div id="wrong-questions-list" style="flex: 1; overflow-y: auto; min-height: 0;"></div>
+        <button class="clear-wrong-btn" onclick="clearWrongQuestions()" style="flex-shrink: 0;">清空错题集</button>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h1>📚 毛概刷题系统</h1>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-value" id="total-questions">0</div>
+                    <div class="stat-label">总题数</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="current-question-num">0</div>
+                    <div class="stat-label">当前题号</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="correct-count">0</div>
+                    <div class="stat-label">正确数</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="accuracy">0%</div>
+                    <div class="stat-label">正确率</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="content">
+            <!-- 解析控制面板 -->
+            <div class="parse-controls">
+                <div class="type-selector-title">📄 题目解析控制</div>
+                <button class="parse-btn" onclick="parseAllQuestions()">解析所有题目文件</button>
+                <div class="upload-section">
+                    <input type="file" id="file-input" class="upload-input" accept=".docx" onchange="uploadFile(event)">
+                    <label for="file-input" class="upload-label">📁 上传Word文档</label>
+                    <span id="upload-status" style="margin-left: 10px; color: #666;"></span>
+                </div>
+            </div>
+
+            <!-- 题目类型选择器 -->
+            <div class="question-type-selector" id="question-type-selector">
+                <div class="type-selector-title">📝 选择题目类型</div>
+                <div class="type-buttons" id="type-buttons">
+                    <!-- 动态生成 -->
+                </div>
+            </div>
+            
+            <div id="loading" class="loading">正在加载题目...</div>
+            <div id="error" class="error" style="display: none;"></div>
+            
+            <div id="question-area" style="display: none;">
+                <div class="question-container">
+                    <div class="question-number">题目 <span id="question-id">1</span></div>
+                    <div class="question-text" id="question-text"></div>
+                    
+                    <div class="options" id="options"></div>
+                    
+                    <div class="buttons">
+                        <button class="btn btn-primary" id="submit-btn" onclick="submitAnswer()">提交答案</button>
+                        <button class="btn btn-secondary" id="next-btn" onclick="nextQuestion()" style="display: none;">下一题</button>
+                    </div>
+                    
+                    <div class="explanation" id="explanation">
+                        <div class="explanation-title">📖 解析</div>
+                        <div class="explanation-text" id="explanation-text"></div>
+                    </div>
+                    
+                    <div class="ai-analysis" id="ai-analysis">
+                        <div class="ai-analysis-title">
+                            <span>🤖 AI分析</span>
+                        </div>
+                        <div class="ai-analysis-text" id="ai-analysis-text">
+                            <div class="ai-loading">
+                                <div class="spinner"></div>
+                                <span>AI正在分析答案...</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="navigation">
+                    <button class="nav-btn" id="prev-btn" onclick="prevQuestion()">上一题</button>
+                    <div class="question-counter">
+                        <span id="current-num">1</span> / <span id="total-num">0</span>
+                    </div>
+                    <button class="nav-btn" id="next-nav-btn" onclick="nextQuestion()">下一题</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let questions = [];
+        let currentIndex = 0;
+        let selectedAnswer = '';
+        let answered = false;
+        let questionStatus = {}; // 记录每道题的答题状态: {questionId: 'answered'|'correct'|'wrong'}
+        let wrongQuestions = []; // 错题集
+        let stats = {
+            total: 0,
+            correct: 0,
+            answered: 0
+        };
+        let currentQuestionType = 'all'; // 当前选择的题目类型
+
+        // 解析所有题目文件
+        async function parseAllQuestions() {
+            const parseBtn = document.querySelector('.parse-btn');
+            parseBtn.disabled = true;
+            parseBtn.textContent = '正在解析...';
+            
+            try {
+                const response = await fetch('/api/parse-all-questions', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    }
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    alert(`解析完成！共解析 ${result.data.total_questions} 道题目`);
+                    console.log('解析统计:', result.data.statistics);
+                    
+                    // 重新加载题目类型和题目
+                    await loadQuestionTypes();
+                    await loadQuestions();
+                } else {
+                    alert('解析失败: ' + result.error);
+                }
+            } catch (error) {
+                alert('解析出错: ' + error.message);
+            } finally {
+                parseBtn.disabled = false;
+                parseBtn.textContent = '解析所有题目文件';
+            }
+        }
+
+        // 上传文件
+        async function uploadFile(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            
+            const uploadStatus = document.getElementById('upload-status');
+            uploadStatus.textContent = '正在上传...';
+            
+            const formData = new FormData();
+            formData.append('file', file);
+            
+            try {
+                const response = await fetch('/api/organize-questions', {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    uploadStatus.textContent = '上传成功！';
+                    alert(`文件解析完成！共解析 ${result.data.total_questions} 道题目`);
+                    
+                    // 重新加载题目类型和题目
+                    await loadQuestionTypes();
+                    await loadQuestions();
+                } else {
+                    uploadStatus.textContent = '上传失败';
+                    alert('上传失败: ' + result.error);
+                }
+            } catch (error) {
+                uploadStatus.textContent = '上传出错';
+                alert('上传出错: ' + error.message);
+            }
+            
+            // 清空文件输入
+            event.target.value = '';
+        }
+
+        // 加载题目类型
+        async function loadQuestionTypes() {
+            try {
+                const response = await fetch('/api/question-types');
+                const result = await response.json();
+                
+                if (result.success) {
+                    renderTypeButtons(result.data.types);
+                }
+            } catch (error) {
+                console.error('加载题目类型失败:', error);
+            }
+        }
+
+        // 渲染题目类型按钮
+        function renderTypeButtons(types) {
+            const typeButtons = document.getElementById('type-buttons');
+            typeButtons.innerHTML = '';
+            
+            // 添加"全部"按钮
+            const totalCount = Object.values(types).reduce((sum, type) => sum + type.count, 0);
+            const allBtn = createTypeButton('all', '全部题目', totalCount);
+            allBtn.classList.add('active');
+            typeButtons.appendChild(allBtn);
+            
+            // 添加各类型按钮
+            for (const [typeKey, typeInfo] of Object.entries(types)) {
+                const btn = createTypeButton(typeKey, typeInfo.name, typeInfo.count);
+                typeButtons.appendChild(btn);
+            }
+        }
+
+        // 创建题目类型按钮
+        function createTypeButton(type, name, count) {
+            const btn = document.createElement('button');
+            btn.className = 'type-btn';
+            btn.setAttribute('data-type', type);
+            btn.onclick = () => selectQuestionType(type);
+            
+            btn.innerHTML = `
+                ${name}
+                ${count > 0 ? `<span class="type-count">${count}</span>` : ''}
+            `;
+            
+            return btn;
+        }
+
+        // 选择题目类型
+        async function selectQuestionType(type) {
+            currentQuestionType = type;
+            
+            // 更新按钮状态
+            document.querySelectorAll('.type-btn').forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('data-type') === type) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            // 加载对应类型的题目
+            await loadQuestionsByType(type);
+        }
+
+        // 根据类型加载题目
+        async function loadQuestionsByType(type) {
+            try {
+                let response;
+                
+                if (type === 'all') {
+                    response = await fetch('/api/questions');
+                } else {
+                    response = await fetch(`/api/questions-by-type/${type}`);
+                }
+                
+                if (response.ok) {
+                    const data = await response.json();
+                    
+                    // 检查返回的数据格式
+                    if (data.success === false) {
+                        showError(data.error || '加载题目失败');
+                        return;
+                    }
+                    
+                    questions = data;
+                    
+                    // 确保questions是数组
+                    if (!Array.isArray(questions)) {
+                        console.error('返回的数据不是数组:', questions);
+                        showError('数据格式错误');
+                        return;
+                    }
+                    
+                    if (questions.length === 0) {
+                        showError('该类型暂无题目');
+                        return;
+                    }
+                    
+                    // 重置状态
+                    currentIndex = 0;
+                    selectedAnswer = '';
+                    answered = false;
+                    questionStatus = {};
+                    stats.total = questions.length;
+                    stats.correct = 0;
+                    stats.answered = 0;
+                    
+                    loadWrongQuestions();
+                    updateStats();
+                    renderQuestionGrid();
+                    showQuestion(0);
+                } else {
+                    const result = await response.json();
+                    showError(result.error || '加载题目失败');
+                }
+            } catch (error) {
+                console.error('加载题目出错:', error);
+                showError('加载题目失败: ' + error.message);
+            }
+        }
+
+        // 从localStorage加载错题集
+        function loadWrongQuestions() {
+            const saved = localStorage.getItem('wrongQuestions');
+            if (saved) {
+                try {
+                    wrongQuestions = JSON.parse(saved);
+                    updateWrongCount();
+                    renderWrongQuestions();
+                } catch (e) {
+                    console.error('加载错题集失败:', e);
+                    wrongQuestions = [];
+                }
+            }
+        }
+
+        // 保存错题集到localStorage
+        function saveWrongQuestions() {
+            localStorage.setItem('wrongQuestions', JSON.stringify(wrongQuestions));
+            updateWrongCount();
+        }
+
+        // 添加错题到错题集
+        function addToWrongQuestions(question) {
+            // 检查是否已存在
+            const exists = wrongQuestions.some(q => q.id === question.id);
+            if (!exists) {
+                wrongQuestions.push({
+                    id: question.id,
+                    question: question.question,
+                    options: question.options,
+                    answer: question.answer,
+                    explanation: question.explanation,
+                    timestamp: new Date().toISOString()
+                });
+                saveWrongQuestions();
+                renderWrongQuestions();
+            }
+        }
+
+        // 从错题集移除
+        function removeFromWrongQuestions(questionId) {
+            wrongQuestions = wrongQuestions.filter(q => q.id !== questionId);
+            saveWrongQuestions();
+            renderWrongQuestions();
+        }
+
+        // 清空错题集
+        function clearWrongQuestions() {
+            if (confirm('确定要清空所有错题吗？')) {
+                wrongQuestions = [];
+                saveWrongQuestions();
+                renderWrongQuestions();
+            }
+        }
+
+        // 更新错题数量显示
+        function updateWrongCount() {
+            const wrongCountElement = document.getElementById('wrong-count');
+            if (wrongCountElement) {
+                wrongCountElement.textContent = wrongQuestions.length;
+            }
+        }
+
+        // 渲染错题列表
+        function renderWrongQuestions() {
+            const list = document.getElementById('wrong-questions-list');
+            
+            if (wrongQuestions.length === 0) {
+                list.innerHTML = '<div class="wrong-questions-empty">暂无错题<br>继续加油！💪</div>';
+                return;
+            }
+
+            list.innerHTML = '';
+            wrongQuestions.forEach(wrongQ => {
+                const item = document.createElement('div');
+                item.className = 'wrong-question-item';
+                item.onclick = () => {
+                    // 跳转到该题目
+                    const index = questions.findIndex(q => q.id === wrongQ.id);
+                    if (index !== -1) {
+                        showQuestion(index);
+                        toggleWrongQuestions();
+                    }
+                };
+                
+                item.innerHTML = `
+                    <div class="wrong-question-id">题目 ${wrongQ.id}</div>
+                    <div class="wrong-question-text">${wrongQ.question}</div>
+                `;
+                
+                list.appendChild(item);
+            });
+        }
+
+        // 切换错题集面板
+        function toggleWrongQuestions() {
+            const panel = document.getElementById('wrong-questions-panel');
+            panel.classList.toggle('show');
+            if (panel.classList.contains('show')) {
+                renderWrongQuestions();
+            }
+        }
+
+        // 只看错题模式
+        let wrongQuestionsOnlyMode = false;
+        let originalQuestions = [];
+
+        function viewWrongQuestionsOnly() {
+            if (wrongQuestions.length === 0) {
+                alert('暂无错题！');
+                return;
+            }
+
+            if (!wrongQuestionsOnlyMode) {
+                // 进入只看错题模式
+                originalQuestions = [...questions];
+                wrongQuestionsOnlyMode = true;
+                
+                // 只显示错题
+                const wrongQuestionIds = wrongQuestions.map(q => q.id);
+                questions = questions.filter(q => wrongQuestionIds.includes(q.id));
+                
+                // 更新统计
+                stats.total = questions.length;
+                updateStats();
+                renderQuestionGrid();
+                
+                // 显示第一道错题
+                if (questions.length > 0) {
+                    showQuestion(0);
+                }
+                
+                // 关闭错题集面板
+                toggleWrongQuestions();
+                
+                // 更新按钮文本
+                document.querySelector('.toggle-selector-btn[onclick="toggleWrongQuestions()"]').textContent = 
+                    `❌ 错题集 (${wrongQuestions.length}) - 只看错题模式`;
+            } else {
+                // 退出只看错题模式
+                questions = [...originalQuestions];
+                wrongQuestionsOnlyMode = false;
+                
+                // 更新统计
+                stats.total = questions.length;
+                updateStats();
+                renderQuestionGrid();
+                
+                // 显示第一题
+                if (questions.length > 0) {
+                    showQuestion(0);
+                }
+                
+                // 更新按钮文本
+                document.querySelector('.toggle-selector-btn[onclick="toggleWrongQuestions()"]').innerHTML = 
+                    `❌ 错题集 (<span id="wrong-count">${wrongQuestions.length}</span>)`;
+            }
+        }
+
+        // 加载题目
+        async function loadQuestions() {
+            try {
+                const response = await fetch('/api/questions');
+                
+                if (!response.ok) {
+                    throw new Error(`HTTP ${response.status}: ${response.statusText}`);
+                }
+                
+                const data = await response.json();
+                
+                // 检查返回的数据格式
+                if (data.success === false) {
+                    showError(data.error || '加载题目失败');
+                    return;
+                }
+                
+                questions = data;
+                
+                // 确保questions是数组
+                if (!Array.isArray(questions)) {
+                    console.error('返回的数据不是数组:', questions);
+                    showError('数据格式错误');
+                    return;
+                }
+                
+                if (questions.length === 0) {
+                    showError('没有找到题目，请先解析题目文件');
+                    return;
+                }
+                
+                // 重置状态
+                currentIndex = 0;
+                selectedAnswer = '';
+                answered = false;
+                questionStatus = {};
+                stats.total = questions.length;
+                stats.correct = 0;
+                stats.answered = 0;
+                
+                loadWrongQuestions(); // 加载错题集
+                updateStats();
+                renderQuestionGrid();
+                showQuestion(0);
+            } catch (error) {
+                console.error('加载题目出错:', error);
+                showError('加载题目失败: ' + error.message);
+            }
+        }
+
+        function toggleQuestionSelector() {
+            const selector = document.getElementById('question-selector');
+            selector.classList.toggle('show');
+        }
+
+        function renderQuestionGrid() {
+            const grid = document.getElementById('question-grid');
+            grid.innerHTML = '';
+            
+            questions.forEach((question, index) => {
+                const item = document.createElement('div');
+                item.className = 'question-item';
+                item.textContent = question.id;
+                item.onclick = () => {
+                    showQuestion(index);
+                    toggleQuestionSelector();
+                };
+                
+                // 根据状态设置样式
+                if (index === currentIndex) {
+                    item.classList.add('current');
+                }
+                
+                const status = questionStatus[question.id];
+                if (status === 'correct') {
+                    item.classList.add('correct');
+                } else if (status === 'wrong') {
+                    item.classList.add('wrong');
+                } else if (status === 'answered') {
+                    item.classList.add('answered');
+                }
+                
+                grid.appendChild(item);
+            });
+        }
+
+        function jumpToQuestion() {
+            const input = document.getElementById('jump-input');
+            const questionNum = parseInt(input.value);
+            
+            if (isNaN(questionNum) || questionNum < 1) {
+                alert('请输入有效的题号！');
+                return;
+            }
+            
+            // 根据题目ID查找索引
+            const index = questions.findIndex(q => q.id === questionNum);
+            if (index === -1) {
+                alert(`未找到题号为 ${questionNum} 的题目！`);
+                return;
+            }
+            
+            showQuestion(index);
+            toggleQuestionSelector();
+            input.value = '';
+        }
+
+        function showError(message) {
+            document.getElementById('loading').style.display = 'none';
+            document.getElementById('error').style.display = 'block';
+            document.getElementById('error').textContent = message;
+        }
+
+        function showQuestion(index) {
+            if (index < 0 || index >= questions.length) return;
+            
+            currentIndex = index;
+            const question = questions[index];
+            selectedAnswer = '';
+            answered = false;
+            
+            document.getElementById('loading').style.display = 'none';
+            document.getElementById('error').style.display = 'none';
+            document.getElementById('question-area').style.display = 'block';
+            
+            document.getElementById('question-id').textContent = question.id;
+            document.getElementById('question-text').textContent = question.question;
+            document.getElementById('current-num').textContent = index + 1;
+            document.getElementById('total-num').textContent = questions.length;
+            document.getElementById('current-question-num').textContent = question.id;
+            
+            // 根据题目类型渲染不同的界面
+            const optionsDiv = document.getElementById('options');
+            const submitBtn = document.getElementById('submit-btn');
+            
+            if (question.type === 'essay') {
+                // 解答题：显示文本输入框
+                optionsDiv.innerHTML = `
+                    <div style="margin-bottom: 20px;">
+                        <label for="essay-answer" style="display: block; margin-bottom: 10px; font-weight: 600; color: #333;">
+                            请写下你的答案：
+                        </label>
+                        <textarea 
+                            id="essay-answer" 
+                            style="width: 100%; height: 150px; padding: 15px; border: 2px solid #e0e0e0; border-radius: 10px; 
+                                   font-size: 16px; line-height: 1.6; resize: vertical; font-family: inherit;"
+                            placeholder="在此输入你的答案..."
+                            ${answered ? 'disabled' : ''}
+                            onchange="selectEssayAnswer(this.value)"
+                        ></textarea>
+                    </div>
+                `;
+                submitBtn.textContent = '提交答案';
+            } else {
+                // 选择题：显示选项
+                optionsDiv.innerHTML = '';
+                question.options.forEach(option => {
+                    const optionDiv = document.createElement('div');
+                    optionDiv.className = 'option';
+                    optionDiv.onclick = () => selectOption(option.label);
+                    
+                    // 多选题使用复选框，单选题和判断题使用单选框
+                    const inputType = question.type === 'multiple_choice' ? 'checkbox' : 'radio';
+                    const inputName = question.type === 'multiple_choice' ? `answer_${option.label}` : 'answer';
+                    
+                    optionDiv.innerHTML = `
+                        <input type="${inputType}" name="${inputName}" value="${option.label}" id="opt-${option.label}">
+                        <span class="option-label">${option.label}.</span>
+                        <span class="option-text">${option.text}</span>
+                    `;
+                    
+                    optionsDiv.appendChild(optionDiv);
+                });
+                submitBtn.textContent = '提交答案';
+            }
+            
+            // 重置按钮状态和UI
+            document.getElementById('submit-btn').style.display = 'block';
+            document.getElementById('next-btn').style.display = 'none';
+            document.getElementById('explanation').classList.remove('show');
+            document.getElementById('ai-analysis').classList.remove('show');
+            
+            // 清除选项的高亮状态
+            document.querySelectorAll('.option').forEach(opt => {
+                opt.classList.remove('selected', 'correct', 'wrong');
+                const input = opt.querySelector('input[type="radio"], input[type="checkbox"]');
+                if (input) {
+                    input.checked = false;
+                }
+            });
+            
+            // 更新导航按钮
+            document.getElementById('prev-btn').disabled = index === 0;
+            document.getElementById('next-nav-btn').disabled = index === questions.length - 1;
+            
+            // 更新题目网格中的当前题目高亮
+            renderQuestionGrid();
+        }
+
+        function selectEssayAnswer(answer) {
+            if (answered) return;
+            selectedAnswer = answer;
+        }
+
+        function selectOption(label) {
+            if (answered) return;
+            
+            const question = questions[currentIndex];
+            
+            if (question.type === 'multiple_choice') {
+                // 多选题：处理复选框
+                const checkbox = document.querySelector(`input[type="checkbox"][value="${label}"]`);
+                if (checkbox) {
+                    checkbox.checked = !checkbox.checked;
+                }
+                
+                // 收集所有选中的选项
+                const selectedOptions = [];
+                document.querySelectorAll('input[type="checkbox"]:checked').forEach(cb => {
+                    selectedOptions.push(cb.value);
+                });
+                selectedAnswer = selectedOptions.join(',');
+                
+                // 更新UI高亮
+                const optionDiv = checkbox.closest('.option');
+                if (checkbox.checked) {
+                    optionDiv.classList.add('selected');
+                } else {
+                    optionDiv.classList.remove('selected');
+                }
+            } else {
+                // 单选题和判断题：处理单选框
+                selectedAnswer = label;
+                
+                // 更新UI
+                document.querySelectorAll('.option').forEach(opt => {
+                    opt.classList.remove('selected');
+                    const radio = opt.querySelector('input[type="radio"]');
+                    if (radio && radio.value === label) {
+                        opt.classList.add('selected');
+                        radio.checked = true;
+                    } else if (radio) {
+                        radio.checked = false;
+                    }
+                });
+            }
+        }
+
+        async function submitAnswer() {
+            const question = questions[currentIndex];
+            
+            // 检查是否已选择答案
+            if (question.type === 'essay') {
+                const essayAnswer = document.getElementById('essay-answer')?.value?.trim();
+                if (!essayAnswer) {
+                    alert('请先输入答案！');
+                    return;
+                }
+                selectedAnswer = essayAnswer;
+            } else {
+                if (!selectedAnswer) {
+                    alert('请先选择答案！');
+                    return;
+                }
+            }
+            
+            if (answered) return;
+            
+            answered = true;
+            
+            // 判断答案是否正确
+            let isCorrect = false;
+            
+            if (question.type === 'essay') {
+                // 解答题：暂时标记为正确（实际应该由老师批改）
+                isCorrect = true; // 或者可以设置为 false 让用户自己判断
+            } else if (question.type === 'multiple_choice') {
+                // 多选题：检查选中的选项是否完全匹配答案
+                const selectedOptions = selectedAnswer.split(',').sort().join(',');
+                const correctOptions = question.answer.split(',').sort().join(',');
+                isCorrect = selectedOptions === correctOptions;
+            } else {
+                // 单选题和判断题：直接比较
+                isCorrect = selectedAnswer === question.answer;
+            }
+            
+            if (isCorrect) {
+                stats.correct++;
+                questionStatus[question.id] = 'correct';
+            } else {
+                questionStatus[question.id] = 'wrong';
+            }
+            stats.answered++;
+            
+            // 显示答案结果
+            if (question.type === 'essay') {
+                // 解答题：显示参考答案（如果有）
+                if (question.explanation) {
+                    document.getElementById('explanation-text').textContent = '参考答案：' + question.explanation;
+                    document.getElementById('explanation').classList.add('show');
+                }
+                
+                // 禁用文本框
+                const essayTextarea = document.getElementById('essay-answer');
+                if (essayTextarea) {
+                    essayTextarea.disabled = true;
+                }
+            } else {
+                // 选择题：显示正确答案和错误答案
+                document.querySelectorAll('.option').forEach(opt => {
+                    const input = opt.querySelector('input[type="radio"], input[type="checkbox"]');
+                    if (input) {
+                        const label = input.value;
+                        opt.classList.remove('selected', 'correct', 'wrong');
+                        
+                        if (question.type === 'multiple_choice') {
+                            // 多选题处理
+                            const correctAnswers = question.answer.split(',');
+                            if (correctAnswers.includes(label)) {
+                                opt.classList.add('correct');
+                            } else if (selectedAnswer.split(',').includes(label) && !isCorrect) {
+                                opt.classList.add('wrong');
+                            }
+                        } else {
+                            // 单选题和判断题处理
+                            if (label === question.answer) {
+                                opt.classList.add('correct');
+                            } else if (label === selectedAnswer && !isCorrect) {
+                                opt.classList.add('wrong');
+                            }
+                        }
+                    }
+                });
+                
+                // 显示解析
+                if (question.explanation) {
+                    document.getElementById('explanation-text').textContent = question.explanation;
+                    document.getElementById('explanation').classList.add('show');
+                }
+            }
+            
+            // 显示AI分析区域并开始分析
+            const aiAnalysisDiv = document.getElementById('ai-analysis');
+            const aiAnalysisText = document.getElementById('ai-analysis-text');
+            aiAnalysisDiv.classList.add('show', 'loading');
+            aiAnalysisText.innerHTML = '<div class="ai-loading"><div class="spinner"></div><span>AI正在分析答案...</span></div>';
+            
+            // 调用AI分析API
+            try {
+                let selectedOptionText = '';
+                let correctOptionText = '';
+                
+                if (question.type === 'essay') {
+                    selectedOptionText = selectedAnswer;
+                    correctOptionText = question.explanation || '暂无参考答案';
+                } else {
+                    selectedOptionText = question.options.find(opt => opt.label === selectedAnswer)?.text || '';
+                    correctOptionText = question.options.find(opt => opt.label === question.answer)?.text || '';
+                }
+                
+                const response = await fetch('/api/analyze-answer', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        question: question.question,
+                        selected_option: selectedAnswer,
+                        selected_text: selectedOptionText,
+                        correct_answer: question.answer,
+                        all_options: question.options
+                    })
+                });
+                
+                const result = await response.json();
+                
+                if (result.success) {
+                    const analysis = result.data.analysis || '分析完成';
+                    const isCorrectAI = result.data.is_correct !== undefined ? result.data.is_correct : isCorrect;
+                    
+                    // 如果AI分析结果为错误，添加到错题集
+                    if (!isCorrectAI) {
+                        addToWrongQuestions(question);
+                    }
+                    
+                    aiAnalysisText.innerHTML = `
+                        <div style="margin-bottom: 10px;">
+                            <strong style="color: ${isCorrectAI ? '#4caf50' : '#f44336'};">
+                                ${isCorrectAI ? '✓ 答案正确' : '✗ 答案错误'}
+                            </strong>
+                        </div>
+                        <div>${analysis}</div>
+                    `;
+                } else {
+                    // 如果AI分析失败，但答案确实错误，也添加到错题集
+                    if (!isCorrect) {
+                        addToWrongQuestions(question);
+                    }
+                    aiAnalysisText.innerHTML = `<div style="color: #f44336;">AI分析失败: ${result.error || '未知错误'}</div>`;
+                }
+            } catch (error) {
+                // 如果AI分析出错，但答案确实错误，也添加到错题集
+                if (!isCorrect) {
+                    addToWrongQuestions(question);
+                }
+                aiAnalysisText.innerHTML = `<div style="color: #f44336;">AI分析出错: ${error.message}</div>`;
+            } finally {
+                aiAnalysisDiv.classList.remove('loading');
+            }
+            
+            // 更新按钮
+            document.getElementById('submit-btn').style.display = 'none';
+            document.getElementById('next-btn').style.display = 'block';
+            
+            // 更新题目网格状态
+            renderQuestionGrid();
+            
+            updateStats();
+        }
+
+        function nextQuestion() {
+            if (currentIndex < questions.length - 1) {
+                showQuestion(currentIndex + 1);
+            }
+        }
+
+        function prevQuestion() {
+            if (currentIndex > 0) {
+                showQuestion(currentIndex - 1);
+            }
+        }
+
+        function updateStats() {
+            document.getElementById('total-questions').textContent = stats.total;
+            document.getElementById('correct-count').textContent = stats.correct;
+            const accuracy = stats.answered > 0 ? Math.round((stats.correct / stats.answered) * 100) : 0;
+            document.getElementById('accuracy').textContent = accuracy + '%';
+        }
+
+        // 键盘快捷键
+        document.addEventListener('keydown', (e) => {
+            // 如果输入框获得焦点，不处理快捷键
+            if (document.activeElement.tagName === 'INPUT') {
+                if (e.key === 'Enter' && document.activeElement.id === 'jump-input') {
+                    jumpToQuestion();
+                }
+                return;
+            }
+            
+            if (e.key === 'ArrowLeft') {
+                prevQuestion();
+            } else if (e.key === 'ArrowRight') {
+                nextQuestion();
+            } else if (e.key === 'Enter' && !answered) {
+                submitAnswer();
+            } else if (e.key >= 'A' && e.key <= 'D' && !answered) {
+                selectOption(e.key);
+            } else if (e.key === 'Escape') {
+                // ESC键关闭题目选择器
+                document.getElementById('question-selector').classList.remove('show');
+            }
+        });
+
+        // 页面加载时初始化
+        async function initialize() {
+            try {
+                await loadQuestionTypes();
+                
+                // 默认选择"全部题目"
+                currentQuestionType = 'all';
+                
+                await loadQuestionsByType('all');
+            } catch (error) {
+                console.error('初始化失败:', error);
+                showError('页面初始化失败: ' + error.message);
+            }
+        }
+        
+        initialize();
+    </script>
+</body>
+</html>
+

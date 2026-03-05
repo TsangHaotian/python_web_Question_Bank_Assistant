@@ -1,0 +1,2016 @@
+[
+  {
+    "id": 364,
+    "type": "true_false",
+    "question": "新民主主义革命和社会主义革命是性质相同但又互不相联的两个革命过",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 365,
+    "type": "true_false",
+    "question": "推动城乡发展一体化，是解决“三农”问题的根本途径。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 366,
+    "type": "true_false",
+    "question": "股份制利于提高企业和资本的运作效率，只适用于资本主义。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 367,
+    "type": "true_false",
+    "question": "引导个体农民、个体手工业者走集体化的道路，改造私人资本主义工商",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 368,
+    "type": "true_false",
+    "question": "走中国工业化道路，必须积极探索适合我国情况的经济体制和运行机",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 369,
+    "type": "true_false",
+    "question": "社会主义基本制度的确立，使广大劳动人民真正成为国家的主人。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 370,
+    "type": "true_false",
+    "question": "近代中国民族资本主义虽然在整个社会经济中占据主导地位，但受外国",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 371,
+    "type": "true_false",
+    "question": "新民主主义革命只能和必须由农民阶级及其政党充当领导者。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 372,
+    "type": "true_false",
+    "question": "只有完成了由生产资料的私人所有制到社会主义所有制的过渡，才利于",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 373,
+    "type": "true_false",
+    "question": "毛泽东在对革命实践经验和教训科学总结的基础上，系统阐述了旧民主",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 374,
+    "type": "true_false",
+    "question": "搞清楚什么是社会主义、怎样建设社会主义，关键是要在“以阶级斗争",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 375,
+    "type": "true_false",
+    "question": "当今世界是互相孤立的世界，中国的发展必须脱离世界。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 376,
+    "type": "true_false",
+    "question": "习近平新时代中国特色社会主义思想是当代中国马克思主义、21 世纪马",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 377,
+    "type": "true_false",
+    "question": "现代化史观是共产党员革命的出发点与归宿。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 378,
+    "type": "true_false",
+    "question": "近代中国社会经济状况不允许走资本主义道路，如果搞资本主义只能成",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 379,
+    "type": "true_false",
+    "question": "新三民主义反映了中国革命的基本规律，指明了中国革命的对象、动",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 380,
+    "type": "true_false",
+    "question": "中国解决所有问题的关键是要靠依赖外援。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 381,
+    "type": "true_false",
+    "question": "“以经济建设为中心，坚持四项基本原则，坚持改革开放”是实现社会",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 382,
+    "type": "true_false",
+    "question": "哲学社会科学是人们认识世界、改造世界的重要工具，是推动历史发展",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 383,
+    "type": "true_false",
+    "question": "总的来说，毛泽东的错误是第一位的，功绩是第二位的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 384,
+    "type": "true_false",
+    "question": "土地改革所依靠的基本力量只能和必须是中农。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 385,
+    "type": "true_false",
+    "question": "半社会主义性质的合作社经济是个体经济向社会主义集体经济过渡的形",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 386,
+    "type": "true_false",
+    "question": "民族资产阶级可以充当革命的主要力量，却不能成为革命的领导力量。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 387,
+    "type": "true_false",
+    "question": "实现社会主义现代化，最根本的就是要通过改革，不断促进先进生产力",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 388,
+    "type": "true_false",
+    "question": "无产阶级要保持在民主革命中的领导权，就必须建立和发展人民的革命",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 389,
+    "type": "true_false",
+    "question": "坚持独立自主就要坚持中国的事情必须由中国人民自己作主张、自己来",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 390,
+    "type": "true_false",
+    "question": "建设社会主义，必须不断在实践中积累经验，逐步克服盲目性，认识客",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 391,
+    "type": "true_false",
+    "question": "政治问题主要是对人民群众的态度问题、同人民群众的关系问题。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 392,
+    "type": "true_false",
+    "question": "马克思主义只有正确运用于实践并在实践中不断发展才能体现其科学",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 393,
+    "type": "true_false",
+    "question": "全行业公私合营后，企业的生产关系仍然是资本主义的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 394,
+    "type": "true_false",
+    "question": "国家资本主义是一种独立的经济形态，其性质必然是资本主义的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 395,
+    "type": "true_false",
+    "question": "改革开放前的社会主义实践探索为改革开放后的社会主义实践探索积累",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 396,
+    "type": "true_false",
+    "question": "使全球经济日益融为一体的经济全球化浪潮，是当今世界的生产力、世",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 397,
+    "type": "true_false",
+    "question": "毛泽东思想为中华民族伟大复兴根本社会条件的创造、根本政治前提和",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 398,
+    "type": "true_false",
+    "question": "科学技术是经济社会发展中最活跃、最具革命性的因素，是先进生产力的集中体现和主要标志。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 399,
+    "type": "true_false",
+    "question": "没有自主创新，就没有我们在世界科技领域中的位置。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 400,
+    "type": "true_false",
+    "question": "改革开放以来形成的中国特色社会主义理论体系是指导党和人民沿着中国特色社会主义道路实现中华民族伟大复兴的正确理论，是立于时代前沿、与时俱进的科学理论。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 401,
+    "type": "true_false",
+    "question": "在新民主主义时期，民族资产阶级作为一个剥削阶级，必须被彻底消灭，无法团结和改造。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 402,
+    "type": "true_false",
+    "question": "中国民族资产阶级虽然愿意，但没有能力彻底推翻帝国主义和封建势力。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 403,
+    "type": "true_false",
+    "question": "帝国主义希望中国民族资产阶级能够建立独立的资产阶级共和国。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 404,
+    "type": "true_false",
+    "question": "股份制利于提高企业和资本的运作效率，只适用于资本主义。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 405,
+    "type": "true_false",
+    "question": "毛泽东思想形成和发展的历史条件，与我们今天面临的形势和任务有很大的不同，这减弱和降低了毛泽东思想的科学价值。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 406,
+    "type": "true_false",
+    "question": "始终代表中国先进生产力的发展要求，大力促进先进生产力的发展，是我们党站在时代前列、保持先进性的根本体现和根本要求。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 407,
+    "type": "true_false",
+    "question": "没有在领导新民主主义革命的历程中，党由小到大、由弱到强的实践，就不会有党的建设的理论。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 408,
+    "type": "true_false",
+    "question": "中国的民族资产阶级因为不剥削工人而可以团结和改造。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 409,
+    "type": "true_false",
+    "question": "知识分子是先进生产力的开拓者，在改革开放和现代化建设中有着特殊重要的作用。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 410,
+    "type": "true_false",
+    "question": "经济文化比较落后的国家无法先于发达国家实行社会主义革命、建立社会主义制度。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 411,
+    "type": "true_false",
+    "question": "新民主主义革命的艰辛探索奠定了革命理论形成的实践基础。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 412,
+    "type": "true_false",
+    "question": "坚持中国特色社会主义政治发展道路，最根本的是要坚持党的领导、人民当家作主、依法治国有机统一。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 413,
+    "type": "true_false",
+    "question": "人民是我们国家的主人，是决定我国前途和命运的根本力量，是历史的真正创造者。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 414,
+    "type": "true_false",
+    "question": "拥有马克思主义科学理论指导是我们党坚定信仰信念、把握历史主动的根本所在。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 415,
+    "type": "true_false",
+    "question": "社会主义改造就是变革不适应工业化发展要求的生产关系，是围绕着社会主义工业化建设这个中心任务进行的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 416,
+    "type": "true_false",
+    "question": "虽然近代中国仍然保留着形式上的独立，实际上已经受制于帝国主义列强，丧失了真正独立的地位，成为帝国主义列强的半殖民地。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 417,
+    "type": "true_false",
+    "question": "党必须在宪法和法律范围内活动，任何一级党组织和领导人都不能有超出法律之上的权力。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 418,
+    "type": "true_false",
+    "question": "社会主义革命是民主主义革命的必要准备，民主主义革命是社会主义革命的必然趋势。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 419,
+    "type": "true_false",
+    "question": "毛泽东提出要实现马克思主义的中国化，源于对中国革命进程中正反两个方面的实践经验的科学总结。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 420,
+    "type": "true_false",
+    "question": "无产阶级及其政党对中国革命的领导权是自然而然得来的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 421,
+    "type": "true_false",
+    "question": "社会主义要体现出相对于资本主义的优势并最终战胜资本主义，必须大胆借鉴和吸收包括资本主义文明在内的一切人类文明成果。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 422,
+    "type": "true_false",
+    "question": "照抄照搬别国经验、别国模式，从来不能得到成功。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 423,
+    "type": "true_false",
+    "question": "贯彻“三个代表”要求，关键在坚持与时俱进，核心在保持党的先进性，本质在坚持执政为民。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 424,
+    "type": "true_false",
+    "question": "计划经济是社会主义的基本特征，市场经济是资本主义特有的东西。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 425,
+    "type": "true_false",
+    "question": "调动一切积极因素为社会主义事业服务，必须坚持中国共产党的领导。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 426,
+    "type": "true_false",
+    "question": "新民主主义社会是由新民主主义向社会主义转变的独立的社会形态。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 427,
+    "type": "true_false",
+    "question": "我国社会主义改造的任务完成以后，无产阶级同资产阶级之间的矛盾已经基本解决。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 428,
+    "type": "true_false",
+    "question": "以经济建设为中心是党在改革开放和社会主义现代化建设新时期实现的最根本的拨乱反正。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 429,
+    "type": "true_false",
+    "question": "在近代中国，中国民族资本主义发展成为中国经济的主要形式，并在整个社会经济中占据主导地位。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 430,
+    "type": "true_false",
+    "question": "中国共产党人在新民主主义革命时期可以通过首先占领中心城市来取得革命在全国的胜利。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 431,
+    "type": "true_false",
+    "question": "不能因为革命领袖有失误和错误就全盘否定，抹杀他们的历史功绩，陷入虚无主义的泥潭。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 432,
+    "type": "true_false",
+    "question": "社会主义阵营的强力外援是中国革命取得胜利的根本保证。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 433,
+    "type": "true_false",
+    "question": "中国解决所有问题的关键在于依靠自己的发展。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 434,
+    "type": "true_false",
+    "question": "2008 年国际金融危机的爆发，充分暴露了资本主义制度的固有矛盾，暴露了世界经济增长模式的弊端。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 435,
+    "type": "true_false",
+    "question": "党的领导工作能否保持正确，决定于它能否采取“从群众中来，到群众中去”的方法。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 436,
+    "type": "true_false",
+    "question": "我们党作为执政党，面临的最根本的课题，是能不能始终代表最广大人民的根本利益，始终全心全意为人民服务。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 437,
+    "type": "true_false",
+    "question": "中国特色社会主义理论体系以全新的视野进一步深化和丰富了对共产党执政规律、社会主义建设规律、人类社会发展规律的认识。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 438,
+    "type": "true_false",
+    "question": "只有紧紧抓住和搞好发展，才能从根本上把握人民的愿望，把握社会主义现代化建设的本质，把握我们党执政兴国的关键。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 439,
+    "type": "true_false",
+    "question": "坚持群众路线就要坚持无产阶级的领袖人物是推动历史发展的根本力量。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 440,
+    "type": "true_false",
+    "question": "加强党的思想建设，关键是要以无产阶级思想克服和改造各种非无产阶级思想。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 441,
+    "type": "true_false",
+    "question": "新民主主义革命应当一步到位，直接完成社会主义革命任务。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 442,
+    "type": "true_false",
+    "question": "改革就是否定和抛弃我们建立起来的社会主义基本制度。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 443,
+    "type": "true_false",
+    "question": "普及新文化是中国革命的中心问题，也是新民主主义革命理论的核心问题。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 444,
+    "type": "true_false",
+    "question": "1949 年新中国成立，一个社会主义国家屹立在东方。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 445,
+    "type": "true_false",
+    "question": "与新民主主义国体相适应的政体，是实行民主集中制的人民代表大会制度。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 446,
+    "type": "true_false",
+    "question": "准确把握马克思主义中国化时代化的科学内涵，要做到坚持马克思主义经典作家全部论断与吸收西方治国理政智慧相统一。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 447,
+    "type": "true_false",
+    "question": "在中国搞现代化不能追求太高的速度，但速度低了也不行。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 448,
+    "type": "true_false",
+    "question": "改革开放前的社会主义实践探索为改革开放后的社会主义实践探索积累了经验并准备了条件，改革开放后的社会主义实践探索是对前一个时期探索的坚持、改革、发展。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 449,
+    "type": "true_false",
+    "question": "20 世纪 80 年代末 90 年代初，国际局势发生深刻变化，和平与发展不再是时代的主题。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 450,
+    "type": "true_false",
+    "question": "无产阶级及其政党对中国革命的领导权是自然而然得来的。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 451,
+    "type": "true_false",
+    "question": "习近平新时代中国特色社会主义思想是当代中国马克思主义、21 世纪马克思主义，是中华文化和中国精神的时代精华，是党和人民实践经验和集体智慧的结晶。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 452,
+    "type": "true_false",
+    "question": "努力赶超世界先进水平，就要实行重点发展、迎头赶上的科技发展战略。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 453,
+    "type": "true_false",
+    "question": "改革就是否定和抛弃我们建立起来的社会主义基本制度。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 454,
+    "type": "true_false",
+    "question": "社会主义革命是民主主义革命的必要准备，民主主义革命是社会主义革命的必然趋势。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 455,
+    "type": "true_false",
+    "question": "中国共产党在成立初期，对于发动农民参加革命、建立农村革命根据地的重要性就具有了足够的认识。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 456,
+    "type": "true_false",
+    "question": "在对农业的社会主义改造中，对农民不能采取剥夺的办法，只能引导、说服和教育，使其自愿地走合作化的道路。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 457,
+    "type": "true_false",
+    "question": "改革是社会主义的自我完善和发展，是经济和社会发展的强大动力。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 458,
+    "type": "true_false",
+    "question": "和平与发展成为时代的主题，是世界各种矛盾发展变化和世界抑制战争因素不断增长合力作用的结果。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 459,
+    "type": "true_false",
+    "question": "世界进入帝国主义和无产阶级革命时代后，殖民地半殖民地国家发生的反对帝国主义的革命仍然属于旧的世界资产阶级民主主义革命的范畴。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 460,
+    "type": "true_false",
+    "question": "半殖民地半封建社会，既不同于封建社会，也有别于资本主义社会，蕴含着特殊的社会矛盾和革命要求。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 461,
+    "type": "true_false",
+    "question": "坚持以人为本，最终是为了实现人的全面发展。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 462,
+    "type": "true_false",
+    "question": "党的领导工作能否保持正确，决定于它能否采取“从群众中来，到群众中去”的方法。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 463,
+    "type": "true_false",
+    "question": "中国无论发展到什么程度都永远不称霸，永远不搞扩张。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 464,
+    "type": "true_false",
+    "question": "在新民主主义社会中，土地改革完成后的分散落后的农民个体经济难以满足城市和工业发展对粮食和农产品快速增长的需要。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 465,
+    "type": "true_false",
+    "question": "建设社会主义没有固定的模式，必须结合中国实际，在实践中不懈探索和回答什么是社会主义、怎样建设社会主义这一基本问题。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 466,
+    "type": "true_false",
+    "question": "实现工业化是中国近代以来历史发展的必然要求，也是民族独立和国家富强的必要条件。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 467,
+    "type": "true_false",
+    "question": "在面对外敌侵略时，团结大地主大资产阶级是软弱退让的绥靖行为。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 468,
+    "type": "true_false",
+    "question": "做好思想政治工作，要把先进性要求与广泛性要求结合起来，把做群众",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  },
+  {
+    "id": 469,
+    "type": "true_false",
+    "question": "民族资产阶级可以充当革命的主要力量，却不能成为革命的领导力量。",
+    "options": [
+      {
+        "label": "A",
+        "text": "正确"
+      },
+      {
+        "label": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": "",
+    "explanation": "",
+    "difficulty": "medium",
+    "tags": []
+  }
+]
